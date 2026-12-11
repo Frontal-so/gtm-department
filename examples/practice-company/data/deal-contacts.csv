@@ -1,0 +1,93 @@
+deal_name,company_name,contact_name,contact_title,contact_email,seniority,part_played,last_activity_date,source
+Deal L012,Practice Account L012,Contact L012-1,Head of Operations,contact.l012-1@practice-account-l012.example,head,started it,2026-03-18,practice CRM export
+Deal L012,Practice Account L012,Contact L012-2,Operations Director,contact.l012-2@practice-account-l012.example,director,signed,2026-03-18,practice CRM export
+Deal L012,Practice Account L012,Contact L012-3,Transport Manager,contact.l012-3@practice-account-l012.example,manager,took part,2026-03-18,practice CRM export
+Deal L031,Practice Account L031,Contact L031-1,Head of Operations,contact.l031-1@practice-account-l031.example,head,started it,2026-03-09,practice CRM export
+Deal L031,Practice Account L031,Contact L031-2,Operations Director,contact.l031-2@practice-account-l031.example,director,took part,2026-03-09,practice CRM export
+Deal L057,Practice Account L057,Contact L057-1,Head of Operations,contact.l057-1@practice-account-l057.example,head,started it,2026-03-09,practice CRM export
+Deal L057,Practice Account L057,Contact L057-2,Operations Director,contact.l057-2@practice-account-l057.example,director,took part,2026-03-09,practice CRM export
+Deal F004,Practice Account F004,Contact F004-1,Head of Service,contact.f004-1@practice-account-f004.example,head,started it,2026-03-24,practice CRM export
+Deal F004,Practice Account F004,Contact F004-2,Operations Director,contact.f004-2@practice-account-f004.example,director,took part,2026-03-24,practice CRM export
+Deal F011,Practice Account F011,Contact F011-1,Head of Service,contact.f011-1@practice-account-f011.example,head,started it,2026-02-24,practice CRM export
+Deal F011,Practice Account F011,Contact F011-2,Operations Director,contact.f011-2@practice-account-f011.example,director,signed,2026-02-24,practice CRM export
+Deal F017,Practice Account F017,Contact F017-1,Head of Service,contact.f017-1@practice-account-f017.example,head,started it,2026-02-12,practice CRM export
+Deal F017,Practice Account F017,Contact F017-2,Operations Director,contact.f017-2@practice-account-f017.example,director,took part,2026-02-12,practice CRM export
+Deal W003,Practice Account W003,Contact W003-1,Head of Logistics,contact.w003-1@practice-account-w003.example,head,started it,2026-03-06,practice CRM export
+Deal W003,Practice Account W003,Contact W003-2,Operations Director,contact.w003-2@practice-account-w003.example,director,signed,2026-03-06,practice CRM export
+Deal W003,Practice Account W003,Contact W003-3,Fleet Manager,contact.w003-3@practice-account-w003.example,manager,took part,2026-03-06,practice CRM export
+Deal W003,Practice Account W003,Contact W003-4,Head of IT,contact.w003-4@practice-account-w003.example,head,took part,2026-03-06,practice CRM export
+Deal W006,Practice Account W006,Contact W006-1,Head of Logistics,contact.w006-1@practice-account-w006.example,head,started it,2026-03-12,practice CRM export
+Deal W006,Practice Account W006,Contact W006-2,Operations Director,contact.w006-2@practice-account-w006.example,director,took part,2026-03-12,practice CRM export
+Deal L044,Practice Account L044,Contact L044-1,Head of Operations,contact.l044-1@practice-account-l044.example,head,day-to-day contact,2026-03-30,practice CRM export
+Deal L044,Practice Account L044,Contact L044-2,Operations Director,contact.l044-2@practice-account-l044.example,director,took part,2026-03-30,practice CRM export
+Deal L044,Practice Account L044,Contact L044-3,Transport Manager,contact.l044-3@practice-account-l044.example,manager,took part,2026-03-30,practice CRM export
+Deal W014,Practice Account W014,Contact W014-1,Head of Logistics,contact.w014-1@practice-account-w014.example,head,started it,2026-01-28,practice CRM export
+Deal W014,Practice Account W014,Contact W014-2,Operations Director,contact.w014-2@practice-account-w014.example,director,signed,2026-01-28,practice CRM export
+Deal W014,Practice Account W014,Contact W014-3,Fleet Manager,contact.w014-3@practice-account-w014.example,manager,took part,2026-01-28,practice CRM export
+Deal F002,Practice Account F002,Contact F002-1,Head of Service,contact.f002-1@practice-account-f002.example,head,started it,2026-01-23,practice CRM export
+Deal W031,Practice Account W031,Contact W031-1,Head of Logistics,contact.w031-1@practice-account-w031.example,head,day-to-day contact,2026-03-23,practice CRM export
+Deal W031,Practice Account W031,Contact W031-2,Operations Director,contact.w031-2@practice-account-w031.example,director,took part,2026-03-23,practice CRM export
+Deal W031,Practice Account W031,Contact W031-3,Fleet Manager,contact.w031-3@practice-account-w031.example,manager,took part,2026-03-23,practice CRM export
+Deal W027,Practice Account W027,Contact W027-1,Head of Logistics,contact.w027-1@practice-account-w027.example,head,day-to-day contact,2026-02-25,practice CRM export
+Deal W027,Practice Account W027,Contact W027-2,Operations Director,contact.w027-2@practice-account-w027.example,director,took part,2026-02-25,practice CRM export
+Deal F026,Practice Account F026,Contact F026-1,Head of Service,contact.f026-1@practice-account-f026.example,head,day-to-day contact,2026-03-20,practice CRM export
+Deal W054,Practice Account W054,Contact W054-1,Head of Logistics,contact.w054-1@practice-account-w054.example,head,day-to-day contact,2026-03-16,practice CRM export
+Deal W054,Practice Account W054,Contact W054-2,Operations Director,contact.w054-2@practice-account-w054.example,director,took part,2026-03-16,practice CRM export
+Deal W161,Practice Account W161,Contact W161-1,Head of Logistics,contact.w161-1@practice-account-w161.example,head,day-to-day contact,2026-03-04,practice CRM export
+Deal W161,Practice Account W161,Contact W161-2,Operations Director,contact.w161-2@practice-account-w161.example,director,took part,2026-03-04,practice CRM export
+Deal W161,Practice Account W161,Contact W161-3,Fleet Manager,contact.w161-3@practice-account-w161.example,manager,took part,2026-03-04,practice CRM export
+Deal L096,Practice Account L096,Contact L096-1,Head of Operations,contact.l096-1@practice-account-l096.example,head,day-to-day contact,2026-03-09,practice CRM export
+Deal L096,Practice Account L096,Contact L096-2,Operations Director,contact.l096-2@practice-account-l096.example,director,took part,2026-03-09,practice CRM export
+Deal F044,Practice Account F044,Contact F044-1,Head of Service,contact.f044-1@practice-account-f044.example,head,day-to-day contact,2026-03-04,practice CRM export
+Deal W064,Practice Account W064,Contact W064-1,Head of Logistics,contact.w064-1@practice-account-w064.example,head,started it,2026-03-23,practice CRM export
+Deal W064,Practice Account W064,Contact W064-2,Operations Director,contact.w064-2@practice-account-w064.example,director,took part,2026-03-23,practice CRM export
+Deal L090,Practice Account L090,Contact L090-1,Head of Operations,contact.l090-1@practice-account-l090.example,head,day-to-day contact,2026-03-24,practice CRM export
+Deal C01,Practice Customer C01,Contact C01-1,Head of Logistics,contact.c01-1@practice-customer-c01.example,head,started it,2025-05-20,practice CRM export
+Deal C01,Practice Customer C01,Contact C01-2,Operations Director,contact.c01-2@practice-customer-c01.example,director,signed,2025-05-20,practice CRM export
+Deal C01,Practice Customer C01,Contact C01-3,Fleet Manager,contact.c01-3@practice-customer-c01.example,manager,took part,2025-05-20,practice CRM export
+Deal C02,Practice Customer C02,Contact C02-1,Head of Operations,contact.c02-1@practice-customer-c02.example,head,day-to-day contact,2025-06-12,practice CRM export
+Deal C02,Practice Customer C02,Contact C02-2,Operations Director,contact.c02-2@practice-customer-c02.example,director,signed,2025-06-12,practice CRM export
+Deal C02,Practice Customer C02,Contact C02-3,Transport Manager,contact.c02-3@practice-customer-c02.example,manager,took part,2025-06-12,practice CRM export
+Deal C03,Practice Customer C03,Contact C03-1,Head of Operations,contact.c03-1@practice-customer-c03.example,head,started it,2025-04-28,practice CRM export
+Deal C03,Practice Customer C03,Contact C03-2,Operations Director,contact.c03-2@practice-customer-c03.example,director,signed,2025-04-28,practice CRM export
+Deal C03,Practice Customer C03,Contact C03-3,Transport Manager,contact.c03-3@practice-customer-c03.example,manager,took part,2025-04-28,practice CRM export
+Deal C04,Practice Customer C04,Contact C04-1,Head of Service,contact.c04-1@practice-customer-c04.example,head,started it,2025-06-25,practice CRM export
+Deal C04,Practice Customer C04,Contact C04-2,Operations Director,contact.c04-2@practice-customer-c04.example,director,signed,2025-06-25,practice CRM export
+Deal C04,Practice Customer C04,Contact C04-3,Service Manager,contact.c04-3@practice-customer-c04.example,manager,took part,2025-06-25,practice CRM export
+Deal C05,Practice Customer C05,Contact C05-1,Head of Logistics,contact.c05-1@practice-customer-c05.example,head,started it,2025-08-14,practice CRM export
+Deal C05,Practice Customer C05,Contact C05-2,Operations Director,contact.c05-2@practice-customer-c05.example,director,signed,2025-08-14,practice CRM export
+Deal C05,Practice Customer C05,Contact C05-3,Fleet Manager,contact.c05-3@practice-customer-c05.example,manager,took part,2025-08-14,practice CRM export
+Deal C06,Practice Customer C06,Contact C06-1,Head of Operations,contact.c06-1@practice-customer-c06.example,head,day-to-day contact,2025-07-17,practice CRM export
+Deal C06,Practice Customer C06,Contact C06-2,Operations Director,contact.c06-2@practice-customer-c06.example,director,signed,2025-07-17,practice CRM export
+Deal C06,Practice Customer C06,Contact C06-3,Transport Manager,contact.c06-3@practice-customer-c06.example,manager,took part,2025-07-17,practice CRM export
+Deal C07,Practice Customer C07,Contact C07-1,Head of Operations,contact.c07-1@practice-customer-c07.example,head,started it,2025-09-24,practice CRM export
+Deal C07,Practice Customer C07,Contact C07-2,Operations Director,contact.c07-2@practice-customer-c07.example,director,signed,2025-09-24,practice CRM export
+Deal C07,Practice Customer C07,Contact C07-3,Transport Manager,contact.c07-3@practice-customer-c07.example,manager,took part,2025-09-24,practice CRM export
+Deal C08,Practice Customer C08,Contact C08-1,Head of Logistics,contact.c08-1@practice-customer-c08.example,head,started it,2025-12-10,practice CRM export
+Deal C08,Practice Customer C08,Contact C08-2,Operations Director,contact.c08-2@practice-customer-c08.example,director,signed,2025-12-10,practice CRM export
+Deal C08,Practice Customer C08,Contact C08-3,Fleet Manager,contact.c08-3@practice-customer-c08.example,manager,took part,2025-12-10,practice CRM export
+Deal C09,Practice Customer C09,Contact C09-1,Head of Operations,contact.c09-1@practice-customer-c09.example,head,started it,2025-11-19,practice CRM export
+Deal C09,Practice Customer C09,Contact C09-2,Operations Director,contact.c09-2@practice-customer-c09.example,director,signed,2025-11-19,practice CRM export
+Deal C09,Practice Customer C09,Contact C09-3,Transport Manager,contact.c09-3@practice-customer-c09.example,manager,took part,2025-11-19,practice CRM export
+Deal C10,Practice Customer C10,Contact C10-1,Head of Service,contact.c10-1@practice-customer-c10.example,head,day-to-day contact,2025-11-05,practice CRM export
+Deal C10,Practice Customer C10,Contact C10-2,Operations Director,contact.c10-2@practice-customer-c10.example,director,signed,2025-11-05,practice CRM export
+Deal C10,Practice Customer C10,Contact C10-3,Service Manager,contact.c10-3@practice-customer-c10.example,manager,took part,2025-11-05,practice CRM export
+Deal C11,Practice Customer C11,Contact C11-1,Head of Service,contact.c11-1@practice-customer-c11.example,head,started it,2025-12-17,practice CRM export
+Deal C11,Practice Customer C11,Contact C11-2,Operations Director,contact.c11-2@practice-customer-c11.example,director,signed,2025-12-17,practice CRM export
+Deal C11,Practice Customer C11,Contact C11-3,Service Manager,contact.c11-3@practice-customer-c11.example,manager,took part,2025-12-17,practice CRM export
+Deal W020,Practice Account W020,Contact W020-1,Head of Logistics,contact.w020-1@practice-account-w020.example,head,day-to-day contact,2025-10-30,practice CRM export
+Deal W020,Practice Account W020,Contact W020-2,Operations Director,contact.w020-2@practice-account-w020.example,director,signed,2025-10-30,practice CRM export
+Deal W020,Practice Account W020,Contact W020-3,Fleet Manager,contact.w020-3@practice-account-w020.example,manager,took part,2025-10-30,practice CRM export
+Deal L015,Practice Account L015,Contact L015-1,Head of Operations,contact.l015-1@practice-account-l015.example,head,started it,2025-05-14,practice CRM export
+Deal L015,Practice Account L015,Contact L015-2,Operations Director,contact.l015-2@practice-account-l015.example,director,took part,2025-05-14,practice CRM export
+Deal F008,Practice Account F008,Contact F008-1,Head of Service,contact.f008-1@practice-account-f008.example,head,started it,2025-06-30,practice CRM export
+Deal W012,Practice Account W012,Contact W012-1,Head of Logistics,contact.w012-1@practice-account-w012.example,head,started it,2025-07-29,practice CRM export
+Deal W012,Practice Account W012,Contact W012-2,Operations Director,contact.w012-2@practice-account-w012.example,director,took part,2025-07-29,practice CRM export
+Deal L033,Practice Account L033,Contact L033-1,Head of Operations,contact.l033-1@practice-account-l033.example,head,started it,2025-08-21,practice CRM export
+Deal L033,Practice Account L033,Contact L033-2,Operations Director,contact.l033-2@practice-account-l033.example,director,took part,2025-08-21,practice CRM export
+Deal F022,Practice Account F022,Contact F022-1,Head of Service,contact.f022-1@practice-account-f022.example,head,started it,2025-10-28,practice CRM export
+Deal W025,Practice Account W025,Contact W025-1,Head of Logistics,contact.w025-1@practice-account-w025.example,head,started it,2025-11-12,practice CRM export
+Deal W025,Practice Account W025,Contact W025-2,Operations Director,contact.w025-2@practice-account-w025.example,director,took part,2025-11-12,practice CRM export
+Deal L048,Practice Account L048,Contact L048-1,Head of Operations,contact.l048-1@practice-account-l048.example,head,started it,2025-12-03,practice CRM export
+Deal L048,Practice Account L048,Contact L048-2,Operations Director,contact.l048-2@practice-account-l048.example,director,took part,2025-12-03,practice CRM export
+Deal F030,Practice Account F030,Contact F030-1,Head of Service,contact.f030-1@practice-account-f030.example,head,started it,2025-12-15,practice CRM export

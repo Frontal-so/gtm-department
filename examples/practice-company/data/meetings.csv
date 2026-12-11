@@ -1,0 +1,19 @@
+meeting_id,company_name,company_domain,contact_name,contact_title,email,attendees,meeting_type,campaign_id,booked_on,meeting_date,meeting_time,status
+M01,Practice Account W031,practice-account-w031.example,Contact W031-1,Head of Logistics,contact.w031-1@practice-account-w031.example,the contact,discovery,,2026-01-15,2026-02-04,10:00,held
+M02,Practice Account L044,practice-account-l044.example,Contact L044-1,Head of Operations,contact.l044-1@practice-account-l044.example,the contact,discovery,C1,2026-01-28,2026-02-03,14:00,held
+M03,Practice Account W027,practice-account-w027.example,Contact W027-1,Head of Logistics,contact.w027-1@practice-account-w027.example,the contact,discovery,C3,2026-01-30,2026-02-04,15:00,held
+M04,Practice Account F026,practice-account-f026.example,Contact F026-1,Head of Service,contact.f026-1@practice-account-f026.example,the contact,discovery,C2,2026-02-04,2026-02-10,09:30,held
+M05,Practice Account W054,practice-account-w054.example,Contact W054-1,Head of Logistics,contact.w054-1@practice-account-w054.example,the contact,discovery,C3B,2026-02-06,2026-02-19,11:00,held
+M06,Practice Account W161,practice-account-w161.example,Contact W161-1,Head of Logistics,contact.w161-1@practice-account-w161.example,the contact,discovery,E1,2026-02-11,2026-02-12,13:00,held
+M07,Practice Account W163,practice-account-w163.example,Contact W163-1,Operations Director,contact.w163-1@practice-account-w163.example,the contact,discovery,E1,2026-02-11,2026-02-19,15:30,held
+M08,Practice Account W165,practice-account-w165.example,Contact W165-2,Operations Director,contact.w165-2@practice-account-w165.example,the contact,discovery,E1,2026-02-11,2026-02-20,10:00,no-show
+M09,Practice Account L096,practice-account-l096.example,Contact L096-1,Head of Operations,contact.l096-1@practice-account-l096.example,the contact,discovery,C1,2026-02-12,2026-02-13,11:30,held
+M10,Practice Account L044,practice-account-l044.example,Contact L044-1,Head of Operations,contact.l044-1@practice-account-l044.example,Head of Operations; Operations Director; a planner,demo,C1,2026-02-03,2026-02-17,14:00,held
+M11,Practice Account W031,practice-account-w031.example,Contact W031-1,Head of Logistics,contact.w031-1@practice-account-w031.example,Head of Operations; Operations Director; a planner,demo,,2026-02-04,2026-02-18,10:00,held
+M12,Practice Account W027,practice-account-w027.example,Contact W027-1,Head of Logistics,contact.w027-1@practice-account-w027.example,Head of Operations; Operations Director; a planner,demo,C3,2026-02-20,2026-02-25,15:00,held
+M13,Practice Account F044,practice-account-f044.example,Contact F044-1,Head of Service,contact.f044-1@practice-account-f044.example,the contact,discovery,C4,2026-02-26,2026-03-04,09:00,held
+M14,Practice Account W064,practice-account-w064.example,Contact W064-1,Head of Logistics,contact.w064-1@practice-account-w064.example,the contact,discovery,,2026-03-03,2026-03-05,14:30,held
+M15,Practice Account L096,practice-account-l096.example,Contact L096-1,Head of Operations,contact.l096-1@practice-account-l096.example,Head of Operations; Operations Director; a planner,demo,C1,2026-02-13,2026-03-03,10:30,held
+M16,Practice Account W054,practice-account-w054.example,Contact W054-1,Head of Logistics,contact.w054-1@practice-account-w054.example,Head of Operations; Operations Director; a planner,demo,C3B,2026-02-19,2026-03-12,11:00,held
+M17,Practice Account L090,practice-account-l090.example,Contact L090-1,Head of Operations,contact.l090-1@practice-account-l090.example,the contact,discovery,,2026-03-18,2026-03-24,09:30,held
+M18,Practice Account L044,practice-account-l044.example,Contact L044-1,Head of Operations,contact.l044-1@practice-account-l044.example,Head of Operations; Operations Director; a planner,demo,C1,2026-03-30,2026-04-08,14:00,booked

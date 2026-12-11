@@ -1,0 +1,2 @@
+email,first_name,last_name,title,company_name,company_domain,profile_url,phone,location,role,industry,employee_count,gateway,source,tier,sites,revenue_gbp,revenue_source,tools,tools_note,signal_note,may_match,matched_on
+contact.f055-1@practice-mail.example,Contact,F055-1,Head of Service,,,,,United Kingdom,champion,field services,330,,crm-export (no company recorded),,,,not found (left blank),,not found on public pages (left blank),,contact.f055-1@practice-account-f055.example,first + last name + title + location (last resort: you confirm)

@@ -1,0 +1,6 @@
+stage_order,stage,win_probability,usual_days_in_stage
+1,Discovery,0.1,14
+2,Evaluation,0.25,21
+3,Proposal,0.5,14
+4,Negotiation,0.75,10
+5,Closed,,

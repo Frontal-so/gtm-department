@@ -1,0 +1,4 @@
+email,company_name,campaign_id,opted_out_on,logged_late_days,on_suppression_list,action
+contact.l021-2@practice-account-l021.example,Practice Account L021,C1,2026-02-03,0,"yes, added 2026-02-03",take out of every live sequence in your sending tool (yours to do)
+contact.w023-2@practice-account-w023.example,Practice Account W023,C3,2026-02-03,0,"yes, added 2026-02-03",take out of every live sequence in your sending tool (yours to do)
+contact.w026-2@practice-account-w026.example,Practice Account W026,C3B,2026-02-03,0,"yes, added 2026-02-03",take out of every live sequence in your sending tool (yours to do)

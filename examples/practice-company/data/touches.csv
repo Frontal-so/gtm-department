@@ -1,0 +1,5 @@
+company,domain,person,touched_at,channel,by_role
+Practice Account W031,practice-account-w031.example,Contact W031-1,2026-01-12T10:31:00Z,email,Founder
+Practice Account W031,practice-account-w031.example,Contact W031-1,2026-01-14T14:00:00Z,phone,Founder
+Practice Account F021,practice-account-f021.example,Contact F021-1,2026-02-06T11:15:00Z,email,Rep 2
+Practice Account L090,practice-account-l090.example,Contact L031-1,2026-03-17T09:55:00Z,email,Rep 1

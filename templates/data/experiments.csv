@@ -1,0 +1,1 @@
+experiment_id,hypothesis,type,variable,constants,success_threshold,failure_threshold,min_sends_per_arm,registered_on,launch_date,measure_on,control_campaign_id,variant_campaign_id,status

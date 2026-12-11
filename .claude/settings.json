@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Edit(/work/state/**)",
+      "Edit(/work/exports/**)",
+      "Edit(/examples/practice-company/work/state/**)",
+      "Edit(/examples/practice-company/work/exports/**)",
+      "Edit(**/work/state/**)",
+      "Edit(**/work/exports/**)"
+    ],
+    "ask": [
+      "Bash(node scripts/gtm.mjs decide *)",
+      "Bash(node scripts/gtm.mjs agree *)",
+      "Bash(node scripts/gtm.mjs restart *)",
+      "Bash(node scripts/gtm.mjs standing-rule *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Edit(/gtm/icp.md)",
+      "Edit(/gtm/metric-definitions.md)",
+      "Edit(/gtm/forecast.md)",
+      "Edit(/gtm/decision-rights.md)",
+      "Edit(/examples/practice-company/gtm/icp.md)",
+      "Edit(/examples/practice-company/gtm/metric-definitions.md)",
+      "Edit(/examples/practice-company/gtm/forecast.md)",
+      "Edit(/examples/practice-company/gtm/decision-rights.md)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(mcp__.*|Bash|PowerShell|Write|Edit|MultiEdit|NotebookEdit|Agent|Task|Skill)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/scripts/hooks/guard.mjs"],
+            "timeout": 30,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/scripts/hooks/session-start.mjs"],
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

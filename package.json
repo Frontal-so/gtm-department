@@ -1,0 +1,15 @@
+{
+  "name": "gtm-department",
+  "version": "0.1.0",
+  "description": "8 agents and 64 skills for Claude Code, from your ICP to the board memo. Every decision stays yours.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

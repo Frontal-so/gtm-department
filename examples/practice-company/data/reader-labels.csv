@@ -1,0 +1,101 @@
+record_id,company,evidence_text,source_url,read_on,human_signals,labelled_by
+RL001,Practice Account L001,"Practice Account L001 posts a transport planner role on its careers page, dated this week.",https://practice-account-l001.example/news/item-1,2025-12-01,job_posting,Practice owner
+RL002,Practice Account L038,Practice Account L038 takes new investment to open 3 regional hubs.,https://practice-account-l038.example/news/item-2,2025-12-02,funding_round,Practice owner
+RL003,Practice Account L075,"Practice Account L075 names a new Head of Operations, in post this month.",https://practice-account-l075.example/news/item-3,2025-12-03,new_leader,Practice owner
+RL004,Practice Account F007,Practice Account F007 confirms 50 warehouse roles will go.,https://practice-account-f007.example/news/item-4,2025-12-04,layoffs,Practice owner
+RL005,Practice Account F044,Practice Account F044 opens a new depot in its 6th region.,https://practice-account-f044.example/news/item-5,2025-12-05,market_expansion,Practice owner
+RL006,Practice Account F081,Practice Account F081 updates the opening hours of its trade counter.,https://practice-account-f081.example/news/item-6,2025-12-06,,Practice owner
+RL007,Practice Account F118,Practice Account F118 publishes its annual sustainability report.,https://practice-account-f118.example/news/item-7,2025-12-07,,Practice owner
+RL008,Practice Account W005,"Practice Account W005 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-w005.example/news/item-8,2025-12-08,job_posting; market_expansion,Practice owner
+RL009,Practice Account W042,Practice Account W042 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-w042.example/news/item-9,2025-12-09,new_leader; job_posting,Practice owner
+RL010,Practice Account W079,Practice Account W079 sponsors a local charity run.,https://practice-account-w079.example/news/item-10,2025-12-10,,Practice owner
+RL011,Practice Account W116,"Practice Account W116 posts a transport planner role on its careers page, dated this week.",https://practice-account-w116.example/news/item-11,2025-12-11,job_posting,Practice owner
+RL012,Practice Account W153,Practice Account W153 takes new investment to open 3 regional hubs.,https://practice-account-w153.example/news/item-12,2025-12-12,funding_round,Practice owner
+RL013,Practice Account L010,"Practice Account L010 names a new Head of Operations, in post this month.",https://practice-account-l010.example/news/item-13,2025-12-13,new_leader,Practice owner
+RL014,Practice Account L047,Practice Account L047 confirms 50 warehouse roles will go.,https://practice-account-l047.example/news/item-14,2025-12-14,layoffs,Practice owner
+RL015,Practice Account L084,Practice Account L084 opens a new depot in its 6th region.,https://practice-account-l084.example/news/item-15,2025-12-15,market_expansion,Practice owner
+RL016,Practice Account F016,Practice Account F016 updates the opening hours of its trade counter.,https://practice-account-f016.example/news/item-16,2025-12-16,,Practice owner
+RL017,Practice Account F053,Practice Account F053 publishes its annual sustainability report.,https://practice-account-f053.example/news/item-17,2025-12-17,,Practice owner
+RL018,Practice Account F090,"Practice Account F090 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-f090.example/news/item-18,2025-12-18,job_posting; market_expansion,Practice owner
+RL019,Practice Account F127,Practice Account F127 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-f127.example/news/item-19,2025-12-19,new_leader; job_posting,Practice owner
+RL020,Practice Account W014,Practice Account W014 sponsors a local charity run.,https://practice-account-w014.example/news/item-20,2025-12-20,,Practice owner
+RL021,Practice Account W051,"Practice Account W051 posts a transport planner role on its careers page, dated this week.",https://practice-account-w051.example/news/item-21,2025-12-01,job_posting,Practice owner
+RL022,Practice Account W088,Practice Account W088 takes new investment to open 3 regional hubs.,https://practice-account-w088.example/news/item-22,2025-12-02,funding_round,Practice owner
+RL023,Practice Account W125,"Practice Account W125 names a new Head of Operations, in post this month.",https://practice-account-w125.example/news/item-23,2025-12-03,new_leader,Practice owner
+RL024,Practice Account W162,Practice Account W162 confirms 50 warehouse roles will go.,https://practice-account-w162.example/news/item-24,2025-12-04,layoffs,Practice owner
+RL025,Practice Account L019,Practice Account L019 opens a new depot in its 6th region.,https://practice-account-l019.example/news/item-25,2025-12-05,market_expansion,Practice owner
+RL026,Practice Account L056,Practice Account L056 updates the opening hours of its trade counter.,https://practice-account-l056.example/news/item-26,2025-12-06,,Practice owner
+RL027,Practice Account L093,Practice Account L093 publishes its annual sustainability report.,https://practice-account-l093.example/news/item-27,2025-12-07,,Practice owner
+RL028,Practice Account F025,"Practice Account F025 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-f025.example/news/item-28,2025-12-08,job_posting; market_expansion,Practice owner
+RL029,Practice Account F062,Practice Account F062 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-f062.example/news/item-29,2025-12-09,new_leader; job_posting,Practice owner
+RL030,Practice Account F099,Practice Account F099 sponsors a local charity run.,https://practice-account-f099.example/news/item-30,2025-12-10,,Practice owner
+RL031,Practice Account F136,"Practice Account F136 posts a transport planner role on its careers page, dated this week.",https://practice-account-f136.example/news/item-31,2025-12-11,job_posting,Practice owner
+RL032,Practice Account W023,Practice Account W023 takes new investment to open 3 regional hubs.,https://practice-account-w023.example/news/item-32,2025-12-12,funding_round,Practice owner
+RL033,Practice Account W060,"Practice Account W060 names a new Head of Operations, in post this month.",https://practice-account-w060.example/news/item-33,2025-12-13,new_leader,Practice owner
+RL034,Practice Account W097,Practice Account W097 confirms 50 warehouse roles will go.,https://practice-account-w097.example/news/item-34,2025-12-14,layoffs,Practice owner
+RL035,Practice Account W134,Practice Account W134 opens a new depot in its 6th region.,https://practice-account-w134.example/news/item-35,2025-12-15,market_expansion,Practice owner
+RL036,Practice Account W171,Practice Account W171 updates the opening hours of its trade counter.,https://practice-account-w171.example/news/item-36,2025-12-16,,Practice owner
+RL037,Practice Account L028,Practice Account L028 publishes its annual sustainability report.,https://practice-account-l028.example/news/item-37,2025-12-17,,Practice owner
+RL038,Practice Account L065,"Practice Account L065 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-l065.example/news/item-38,2025-12-18,job_posting; market_expansion,Practice owner
+RL039,Practice Account L102,Practice Account L102 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-l102.example/news/item-39,2025-12-19,new_leader; job_posting,Practice owner
+RL040,Practice Account F034,Practice Account F034 sponsors a local charity run.,https://practice-account-f034.example/news/item-40,2025-12-20,,Practice owner
+RL041,Practice Account F071,"Practice Account F071 posts a transport planner role on its careers page, dated this week.",https://practice-account-f071.example/news/item-41,2025-12-01,job_posting,Practice owner
+RL042,Practice Account F108,Practice Account F108 takes new investment to open 3 regional hubs.,https://practice-account-f108.example/news/item-42,2025-12-02,funding_round,Practice owner
+RL043,Practice Account F145,"Practice Account F145 names a new Head of Operations, in post this month.",https://practice-account-f145.example/news/item-43,2025-12-03,new_leader,Practice owner
+RL044,Practice Account W032,Practice Account W032 confirms 50 warehouse roles will go.,https://practice-account-w032.example/news/item-44,2025-12-04,layoffs,Practice owner
+RL045,Practice Account W069,Practice Account W069 opens a new depot in its 6th region.,https://practice-account-w069.example/news/item-45,2025-12-05,market_expansion,Practice owner
+RL046,Practice Account W106,Practice Account W106 updates the opening hours of its trade counter.,https://practice-account-w106.example/news/item-46,2025-12-06,,Practice owner
+RL047,Practice Account W143,Practice Account W143 publishes its annual sustainability report.,https://practice-account-w143.example/news/item-47,2025-12-07,,Practice owner
+RL048,Practice Account W180,"Practice Account W180 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-w180.example/news/item-48,2025-12-08,job_posting; market_expansion,Practice owner
+RL049,Practice Account L037,Practice Account L037 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-l037.example/news/item-49,2025-12-09,new_leader; job_posting,Practice owner
+RL050,Practice Account L074,Practice Account L074 sponsors a local charity run.,https://practice-account-l074.example/news/item-50,2025-12-10,,Practice owner
+RL051,Practice Account F006,"Practice Account F006 posts a transport planner role on its careers page, dated this week.",https://practice-account-f006.example/news/item-51,2025-12-11,job_posting,Practice owner
+RL052,Practice Account F043,Practice Account F043 takes new investment to open 3 regional hubs.,https://practice-account-f043.example/news/item-52,2025-12-12,funding_round,Practice owner
+RL053,Practice Account F080,"Practice Account F080 names a new Head of Operations, in post this month.",https://practice-account-f080.example/news/item-53,2025-12-13,new_leader,Practice owner
+RL054,Practice Account F117,Practice Account F117 confirms 50 warehouse roles will go.,https://practice-account-f117.example/news/item-54,2025-12-14,layoffs,Practice owner
+RL055,Practice Account W004,Practice Account W004 opens a new depot in its 6th region.,https://practice-account-w004.example/news/item-55,2025-12-15,market_expansion,Practice owner
+RL056,Practice Account W041,Practice Account W041 updates the opening hours of its trade counter.,https://practice-account-w041.example/news/item-56,2025-12-16,,Practice owner
+RL057,Practice Account W078,Practice Account W078 publishes its annual sustainability report.,https://practice-account-w078.example/news/item-57,2025-12-17,,Practice owner
+RL058,Practice Account W115,"Practice Account W115 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-w115.example/news/item-58,2025-12-18,job_posting; market_expansion,Practice owner
+RL059,Practice Account W152,Practice Account W152 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-w152.example/news/item-59,2025-12-19,new_leader; job_posting,Practice owner
+RL060,Practice Account L009,Practice Account L009 sponsors a local charity run.,https://practice-account-l009.example/news/item-60,2025-12-20,,Practice owner
+RL061,Practice Account L046,"Practice Account L046 posts a transport planner role on its careers page, dated this week.",https://practice-account-l046.example/news/item-61,2025-12-01,job_posting,Practice owner
+RL062,Practice Account L083,Practice Account L083 takes new investment to open 3 regional hubs.,https://practice-account-l083.example/news/item-62,2025-12-02,funding_round,Practice owner
+RL063,Practice Account F015,"Practice Account F015 names a new Head of Operations, in post this month.",https://practice-account-f015.example/news/item-63,2025-12-03,new_leader,Practice owner
+RL064,Practice Account F052,Practice Account F052 confirms 50 warehouse roles will go.,https://practice-account-f052.example/news/item-64,2025-12-04,layoffs,Practice owner
+RL065,Practice Account F089,Practice Account F089 opens a new depot in its 6th region.,https://practice-account-f089.example/news/item-65,2025-12-05,market_expansion,Practice owner
+RL066,Practice Account F126,Practice Account F126 updates the opening hours of its trade counter.,https://practice-account-f126.example/news/item-66,2025-12-06,,Practice owner
+RL067,Practice Account W013,Practice Account W013 publishes its annual sustainability report.,https://practice-account-w013.example/news/item-67,2025-12-07,,Practice owner
+RL068,Practice Account W050,"Practice Account W050 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-w050.example/news/item-68,2025-12-08,job_posting; market_expansion,Practice owner
+RL069,Practice Account W087,Practice Account W087 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-w087.example/news/item-69,2025-12-09,new_leader; job_posting,Practice owner
+RL070,Practice Account W124,Practice Account W124 sponsors a local charity run.,https://practice-account-w124.example/news/item-70,2025-12-10,,Practice owner
+RL071,Practice Account W161,"Practice Account W161 posts a transport planner role on its careers page, dated this week.",https://practice-account-w161.example/news/item-71,2025-12-11,job_posting,Practice owner
+RL072,Practice Account L018,Practice Account L018 takes new investment to open 3 regional hubs.,https://practice-account-l018.example/news/item-72,2025-12-12,funding_round,Practice owner
+RL073,Practice Account L055,"Practice Account L055 names a new Head of Operations, in post this month.",https://practice-account-l055.example/news/item-73,2025-12-13,new_leader,Practice owner
+RL074,Practice Account L092,Practice Account L092 confirms 50 warehouse roles will go.,https://practice-account-l092.example/news/item-74,2025-12-14,layoffs,Practice owner
+RL075,Practice Account F024,Practice Account F024 opens a new depot in its 6th region.,https://practice-account-f024.example/news/item-75,2025-12-15,market_expansion,Practice owner
+RL076,Practice Account F061,Practice Account F061 updates the opening hours of its trade counter.,https://practice-account-f061.example/news/item-76,2025-12-16,,Practice owner
+RL077,Practice Account F098,Practice Account F098 publishes its annual sustainability report.,https://practice-account-f098.example/news/item-77,2025-12-17,,Practice owner
+RL078,Practice Account F135,"Practice Account F135 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-f135.example/news/item-78,2025-12-18,job_posting; market_expansion,Practice owner
+RL079,Practice Account W022,Practice Account W022 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-w022.example/news/item-79,2025-12-19,new_leader; job_posting,Practice owner
+RL080,Practice Account W059,Practice Account W059 sponsors a local charity run.,https://practice-account-w059.example/news/item-80,2025-12-20,,Practice owner
+RL081,Practice Account W096,"Practice Account W096 posts a transport planner role on its careers page, dated this week.",https://practice-account-w096.example/news/item-81,2025-12-01,job_posting,Practice owner
+RL082,Practice Account W133,Practice Account W133 takes new investment to open 3 regional hubs.,https://practice-account-w133.example/news/item-82,2025-12-02,funding_round,Practice owner
+RL083,Practice Account W170,"Practice Account W170 names a new Head of Operations, in post this month.",https://practice-account-w170.example/news/item-83,2025-12-03,new_leader,Practice owner
+RL084,Practice Account L027,Practice Account L027 confirms 50 warehouse roles will go.,https://practice-account-l027.example/news/item-84,2025-12-04,layoffs,Practice owner
+RL085,Practice Account L064,Practice Account L064 opens a new depot in its 6th region.,https://practice-account-l064.example/news/item-85,2025-12-05,market_expansion,Practice owner
+RL086,Practice Account L101,Practice Account L101 updates the opening hours of its trade counter.,https://practice-account-l101.example/news/item-86,2025-12-06,,Practice owner
+RL087,Practice Account F033,Practice Account F033 publishes its annual sustainability report.,https://practice-account-f033.example/news/item-87,2025-12-07,,Practice owner
+RL088,Practice Account F070,"Practice Account F070 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-f070.example/news/item-88,2025-12-08,job_posting; market_expansion,Practice owner
+RL089,Practice Account F107,Practice Account F107 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-f107.example/news/item-89,2025-12-09,new_leader; job_posting,Practice owner
+RL090,Practice Account F144,Practice Account F144 sponsors a local charity run.,https://practice-account-f144.example/news/item-90,2025-12-10,,Practice owner
+RL091,Practice Account W031,"Practice Account W031 posts a transport planner role on its careers page, dated this week.",https://practice-account-w031.example/news/item-91,2025-12-11,job_posting,Practice owner
+RL092,Practice Account W068,Practice Account W068 takes new investment to open 3 regional hubs.,https://practice-account-w068.example/news/item-92,2025-12-12,funding_round,Practice owner
+RL093,Practice Account W105,"Practice Account W105 names a new Head of Operations, in post this month.",https://practice-account-w105.example/news/item-93,2025-12-13,new_leader,Practice owner
+RL094,Practice Account W142,Practice Account W142 confirms 50 warehouse roles will go.,https://practice-account-w142.example/news/item-94,2025-12-14,layoffs,Practice owner
+RL095,Practice Account W179,Practice Account W179 opens a new depot in its 6th region.,https://practice-account-w179.example/news/item-95,2025-12-15,market_expansion,Practice owner
+RL096,Practice Account L036,Practice Account L036 updates the opening hours of its trade counter.,https://practice-account-l036.example/news/item-96,2025-12-16,,Practice owner
+RL097,Practice Account L073,Practice Account L073 publishes its annual sustainability report.,https://practice-account-l073.example/news/item-97,2025-12-17,,Practice owner
+RL098,Practice Account F005,"Practice Account F005 posts a depot manager role for its first depot in a new region, opening in the spring.",https://practice-account-f005.example/news/item-98,2025-12-18,job_posting; market_expansion,Practice owner
+RL099,Practice Account F042,Practice Account F042 welcomes a new Operations Director and posts a planner role for the operations team.,https://practice-account-f042.example/news/item-99,2025-12-19,new_leader; job_posting,Practice owner
+RL100,Practice Account F079,Practice Account F079 sponsors a local charity run.,https://practice-account-f079.example/news/item-100,2025-12-20,,Practice owner

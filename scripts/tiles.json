@@ -1,0 +1,531 @@
+{
+  "source": "The approved canvas tile list (v8, tiles-v4), copied 2026-12-11. The check matches every skill to this file.",
+  "agents": [
+    {
+      "order": 1,
+      "name": "Market & ICP",
+      "slug": "market-icp",
+      "tiles": [
+        {
+          "name": "ICP rules",
+          "line": "accept and reject lists first",
+          "chip": "before any list",
+          "skill": "icp-rules"
+        },
+        {
+          "name": "Buying group map",
+          "line": "every role in the deal",
+          "chip": "",
+          "skill": "buying-group-map"
+        },
+        {
+          "name": "Account scoring",
+          "line": "every account scored and tiered",
+          "chip": "",
+          "skill": "account-scoring"
+        },
+        {
+          "name": "Objection mining",
+          "line": "pushback pulled from calls",
+          "chip": "",
+          "skill": "objection-mining"
+        },
+        {
+          "name": "Win patterns",
+          "line": "what your best deals share",
+          "chip": "",
+          "skill": "win-patterns"
+        },
+        {
+          "name": "Account math",
+          "line": "how many accounts your goal needs",
+          "chip": "",
+          "skill": "account-math"
+        },
+        {
+          "name": "Lookalikes",
+          "line": "new accounts shaped like your best",
+          "chip": "top 10 to 20",
+          "skill": "lookalikes"
+        },
+        {
+          "name": "Why-now card",
+          "line": "why this account, this month",
+          "chip": "3 months",
+          "skill": "why-now-card"
+        }
+      ],
+      "decisions": [
+        {
+          "rhythm": "Every month",
+          "handover": "Wins and losses by segment",
+          "call": "expand, hold or drop"
+        },
+        {
+          "rhythm": "Every quarter",
+          "handover": "Three scenarios",
+          "call": "the quarter's plan"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "Signals",
+      "slug": "signals",
+      "tiles": [
+        {
+          "name": "Job changes",
+          "line": "a buyer starts a new role",
+          "chip": "days 14 to 45",
+          "skill": "job-changes"
+        },
+        {
+          "name": "Hiring, funding, news",
+          "line": "events that open budget",
+          "chip": "",
+          "skill": "hiring-funding-news"
+        },
+        {
+          "name": "Morning sweep",
+          "line": "what changed, with the evidence",
+          "chip": "every morning",
+          "skill": "morning-sweep"
+        },
+        {
+          "name": "Signal check",
+          "line": "is the signal real",
+          "chip": "12 checks",
+          "skill": "signal-check"
+        },
+        {
+          "name": "Who first",
+          "line": "one ranked list",
+          "chip": "4 tiers",
+          "skill": "who-first"
+        },
+        {
+          "name": "Layoff hold",
+          "line": "recent layoffs mean wait",
+          "chip": "90 days",
+          "skill": "layoff-hold"
+        },
+        {
+          "name": "Signal stacking",
+          "line": "three at once means act now",
+          "chip": "3+ signals",
+          "skill": "signal-stacking"
+        },
+        {
+          "name": "Response time",
+          "line": "hottest accounts reached within the hour",
+          "chip": "under 1 hour",
+          "skill": "response-time"
+        }
+      ],
+      "decisions": [
+        {
+          "rhythm": "When it happens",
+          "handover": "A fresh signal + evidence",
+          "call": "act, hold or drop"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "Lists & data",
+      "slug": "lists-data",
+      "tiles": [
+        {
+          "name": "Find contacts",
+          "line": "the buying group per account",
+          "chip": "",
+          "skill": "find-contacts"
+        },
+        {
+          "name": "Enrichment",
+          "line": "tested on a sample first",
+          "chip": "10 rows",
+          "skill": "enrichment"
+        },
+        {
+          "name": "Dedupe",
+          "line": "duplicates out",
+          "chip": "under 1%",
+          "skill": "dedupe"
+        },
+        {
+          "name": "Verify",
+          "line": "unverified lists do not send",
+          "chip": "90% or stop",
+          "skill": "verify"
+        },
+        {
+          "name": "List grade",
+          "line": "9 checks before any send",
+          "chip": "below C blocks",
+          "skill": "list-grade"
+        },
+        {
+          "name": "Company cap",
+          "line": "no list floods one company",
+          "chip": "3 max",
+          "skill": "company-cap"
+        },
+        {
+          "name": "Data age",
+          "line": "old lists re-checked before sending",
+          "chip": "6 weeks",
+          "skill": "data-age"
+        },
+        {
+          "name": "Never contact",
+          "line": "customers, open deals, rivals kept out",
+          "chip": "before enriching",
+          "skill": "never-contact"
+        }
+      ],
+      "decisions": [
+        {
+          "rhythm": "When it happens",
+          "handover": "A data or bounce incident",
+          "call": "pause, limit or restart"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "Outbound",
+      "slug": "outbound",
+      "tiles": [
+        {
+          "name": "Exec and team messages",
+          "line": "one per level",
+          "chip": "",
+          "skill": "exec-and-team-messages"
+        },
+        {
+          "name": "First lines",
+          "line": "each with its source",
+          "chip": "",
+          "skill": "first-lines"
+        },
+        {
+          "name": "Sequences",
+          "line": "steps, timing, channels",
+          "chip": "",
+          "skill": "sequences"
+        },
+        {
+          "name": "Campaign builder",
+          "line": "built paused, never launched",
+          "chip": "paused",
+          "skill": "campaign-builder"
+        },
+        {
+          "name": "Deliverability",
+          "line": "bounces past 5% stop the send",
+          "chip": "5% stop",
+          "skill": "deliverability"
+        },
+        {
+          "name": "Inbox test",
+          "line": "placement checked every week",
+          "chip": "80% or pause",
+          "skill": "inbox-test"
+        },
+        {
+          "name": "Spam scan",
+          "line": "every email version checked first",
+          "chip": "0 links in email 1",
+          "skill": "spam-scan"
+        },
+        {
+          "name": "Cold calls",
+          "line": "one-minute script, permission first",
+          "chip": "5 steps",
+          "skill": "cold-calls"
+        }
+      ],
+      "decisions": [
+        {
+          "rhythm": "Every Monday",
+          "handover": "A pipeline gap memo",
+          "call": "the move and its owner"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "name": "Replies & meetings",
+      "slug": "replies-meetings",
+      "tiles": [
+        {
+          "name": "Reply sorter",
+          "line": "every first reply labelled",
+          "chip": "11 types",
+          "skill": "reply-sorter"
+        },
+        {
+          "name": "Unsure replies",
+          "line": "filed apart, never guessed",
+          "chip": "under 0.7 confidence",
+          "skill": "unsure-replies"
+        },
+        {
+          "name": "Referrals",
+          "line": "contacted the same day, referrer named",
+          "chip": "24 h",
+          "skill": "referrals"
+        },
+        {
+          "name": "Positive replies",
+          "line": "scored every Wednesday",
+          "chip": "Wed",
+          "skill": "positive-replies"
+        },
+        {
+          "name": "Account brief",
+          "line": "who is in the room, on one page",
+          "chip": "1 page",
+          "skill": "account-brief"
+        },
+        {
+          "name": "Closer hand-off",
+          "line": "a closer joins when replies pile up",
+          "chip": "50+ a week",
+          "skill": "closer-hand-off"
+        },
+        {
+          "name": "Opt-outs",
+          "line": "logged today, never written again",
+          "chip": "today",
+          "skill": "opt-outs"
+        },
+        {
+          "name": "Angry replies",
+          "line": "each one read by a person",
+          "chip": "over 0.3%: pause",
+          "skill": "angry-replies"
+        }
+      ],
+      "decisions": [
+        {
+          "rhythm": "When it happens",
+          "handover": "A positive reply",
+          "call": "who owns it, what's next"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "name": "Deals",
+      "slug": "deals",
+      "tiles": [
+        {
+          "name": "Call review",
+          "line": "flags every gap in the deal",
+          "chip": "",
+          "skill": "call-review"
+        },
+        {
+          "name": "ICP fit",
+          "line": "keep, nurture or pass",
+          "chip": "0 to 100",
+          "skill": "icp-fit"
+        },
+        {
+          "name": "Follow-up",
+          "line": "in the buyer's own words",
+          "chip": "",
+          "skill": "follow-up"
+        },
+        {
+          "name": "Pipeline review",
+          "line": "stale, slipping, at risk",
+          "chip": "read only",
+          "skill": "pipeline-review"
+        },
+        {
+          "name": "Next campaign",
+          "line": "picked from a play menu",
+          "chip": "",
+          "skill": "next-campaign"
+        },
+        {
+          "name": "Single-threaded",
+          "line": "a second contact brought in",
+          "chip": "",
+          "skill": "single-threaded"
+        },
+        {
+          "name": "Lost deals",
+          "line": "reopened on what has changed",
+          "chip": "",
+          "skill": "lost-deals"
+        },
+        {
+          "name": "Forecast",
+          "line": "weighted value and quota coverage",
+          "chip": "",
+          "skill": "forecast"
+        }
+      ],
+      "decisions": [
+        {
+          "rhythm": "Every Monday",
+          "handover": "Deal exceptions",
+          "call": "which deals get help"
+        },
+        {
+          "rhythm": "Every Monday",
+          "handover": "The evidence per deal",
+          "call": "the number we commit"
+        },
+        {
+          "rhythm": "When it happens",
+          "handover": "A deal changes",
+          "call": "step in or reforecast"
+        },
+        {
+          "rhythm": "When it happens",
+          "handover": "A win or a loss",
+          "call": "one change to ICP or message"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "name": "Content & ads",
+      "slug": "content-ads",
+      "tiles": [
+        {
+          "name": "Missing facts",
+          "line": "asked, never guessed",
+          "chip": "",
+          "skill": "missing-facts"
+        },
+        {
+          "name": "Sales content",
+          "line": "written from your facts only",
+          "chip": "17 formats",
+          "skill": "sales-content"
+        },
+        {
+          "name": "Winning copy",
+          "line": "what your best emails share",
+          "chip": "",
+          "skill": "winning-copy"
+        },
+        {
+          "name": "Paid search",
+          "line": "keywords and search terms audited",
+          "chip": "",
+          "skill": "paid-search"
+        },
+        {
+          "name": "Paid social",
+          "line": "audiences, creative tests, lead forms",
+          "chip": "",
+          "skill": "paid-social"
+        },
+        {
+          "name": "Ad refresh",
+          "line": "new creative before ads wear out",
+          "chip": "14 to 21 days",
+          "skill": "ad-refresh"
+        },
+        {
+          "name": "Dead ads",
+          "line": "spend with no leads gets paused",
+          "chip": "2 to 3x target",
+          "skill": "dead-ads"
+        },
+        {
+          "name": "Retargeting lists",
+          "line": "set up before any campaign",
+          "chip": "before launch",
+          "skill": "retargeting-lists"
+        }
+      ],
+      "decisions": [
+        {
+          "rhythm": "Every month",
+          "handover": "Channel results",
+          "call": "scale, fix or stop"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "name": "Reporting & ops",
+      "slug": "reporting-ops",
+      "tiles": [
+        {
+          "name": "Weekly rhythm",
+          "line": "Mon inboxes, Wed replies, Fri retros",
+          "chip": "3 days",
+          "skill": "weekly-rhythm"
+        },
+        {
+          "name": "Experiments",
+          "line": "one change at a time",
+          "chip": "1 variable",
+          "skill": "experiments"
+        },
+        {
+          "name": "Small samples",
+          "line": "read, never decided on",
+          "chip": "under 500 sends",
+          "skill": "small-samples"
+        },
+        {
+          "name": "Campaign retro",
+          "line": "2x baseline keeps, under 50% stops",
+          "chip": "day 21",
+          "skill": "campaign-retro"
+        },
+        {
+          "name": "Quarterly review",
+          "line": "a lesson seen twice becomes the rule",
+          "chip": "top 3, bottom 3",
+          "skill": "quarterly-review"
+        },
+        {
+          "name": "Real reply rate",
+          "line": "positive replies over all sends",
+          "chip": "5% scales",
+          "skill": "real-reply-rate"
+        },
+        {
+          "name": "Test verdict",
+          "line": "adopt, repeat or drop by lift",
+          "chip": "20% lift",
+          "skill": "test-verdict"
+        },
+        {
+          "name": "Reader test",
+          "line": "label 100 signals before you trust it",
+          "chip": "100 labels",
+          "skill": "reader-test"
+        }
+      ],
+      "decisions": [
+        {
+          "rhythm": "Every month",
+          "handover": "The variance, explained",
+          "call": "what we correct"
+        },
+        {
+          "rhythm": "Every quarter",
+          "handover": "Ramp and attainment ranges",
+          "call": "hiring and quotas"
+        },
+        {
+          "rhythm": "Every quarter",
+          "handover": "A one-page draft",
+          "call": "the board memo"
+        }
+      ]
+    }
+  ]
+}

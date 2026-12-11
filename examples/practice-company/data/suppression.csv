@@ -1,0 +1,15 @@
+email,company_domain,opted_out_on,channel,reason
+contact.l004-1@practice-account-l004.example,practice-account-l004.example,2025-12-01,email,replied asking not to be contacted
+contact.l015-1@practice-account-l015.example,practice-account-l015.example,2026-01-23,email,replied asking to be taken off the list
+contact.l021-2@practice-account-l021.example,practice-account-l021.example,2026-02-03,email,replied asking to be taken off the list
+contact.w023-2@practice-account-w023.example,practice-account-w023.example,2026-02-03,email,replied asking to be taken off the list
+contact.w026-2@practice-account-w026.example,practice-account-w026.example,2026-02-03,email,replied asking to be taken off the list
+contact.f024-2@practice-account-f024.example,practice-account-f024.example,2026-02-05,email,replied asking to be taken off the list
+contact.w065-2@practice-account-w065.example,practice-account-w065.example,2026-02-12,email,replied asking to be taken off the list
+contact.w076-3@practice-account-w076.example,practice-account-w076.example,2026-02-16,email,replied asking to be taken off the list
+contact.f046-2@practice-account-f046.example,practice-account-f046.example,2026-02-18,email,replied asking to be taken off the list
+contact.f051-3@practice-account-f051.example,practice-account-f051.example,2026-02-20,email,replied asking to be taken off the list
+contact.l097-1@practice-account-l097.example,practice-account-l097.example,2026-02-25,email,replied asking to be taken off the list
+contact.f055-3@practice-account-f055.example,practice-account-f055.example,2026-02-25,email,replied asking to be taken off the list
+contact.f062-3@practice-account-f062.example,practice-account-f062.example,2026-03-04,email,replied asking to be taken off the list
+contact.f066-1@practice-account-f066.example,practice-account-f066.example,2026-03-09,email,replied asking to be taken off the list

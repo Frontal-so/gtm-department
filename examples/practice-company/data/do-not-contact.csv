@@ -1,0 +1,52 @@
+email,company_domain,reason,added_on,added_by
+,practice-competitor-1.example,competitor,2025-11-03,Practice owner
+,practice-account-w020.example,customer,2025-11-03,Practice owner
+contact.l023-2@practice-account-l023.example,practice-account-l023.example,asked by phone not to be contacted,2025-12-12,Rep 1
+,practice-partner-1.example,partner,2026-01-05,Practice owner
+,practice-customer-c01.example,customer,2026-01-05,Practice owner
+,practice-customer-c02.example,customer,2026-01-05,Practice owner
+,practice-customer-c03.example,customer,2026-01-05,Practice owner
+,practice-customer-c04.example,customer,2026-01-05,Practice owner
+,practice-customer-c05.example,customer,2026-01-05,Practice owner
+,practice-customer-c06.example,customer,2026-01-05,Practice owner
+,practice-customer-c07.example,customer,2026-01-05,Practice owner
+,practice-customer-c08.example,customer,2026-01-05,Practice owner
+,practice-customer-c09.example,customer,2026-01-05,Practice owner
+,practice-customer-c10.example,customer,2026-01-05,Practice owner
+,practice-customer-c11.example,customer,2026-01-05,Practice owner
+,practice-account-l012.example,open deal,2026-01-05,Practice owner
+,practice-account-l031.example,open deal,2026-01-05,Practice owner
+,practice-account-l057.example,open deal,2026-01-05,Practice owner
+,practice-account-f011.example,open deal,2026-01-05,Practice owner
+,practice-account-f017.example,open deal,2026-01-05,Practice owner
+,practice-account-w003.example,open deal,2026-01-05,Practice owner
+,practice-account-w006.example,open deal,2026-01-05,Practice owner
+,practice-account-f004.example,open deal,2026-01-20,Rep 2
+,practice-account-w014.example,customer,2026-01-28,Founder
+,practice-account-l044.example,open deal,2026-01-29,Rep 1
+,practice-account-w031.example,open deal,2026-02-04,Founder
+,practice-account-w027.example,open deal,2026-02-04,Founder
+contact.l020-1@practice-account-l020.example,practice-account-l020.example,hard bounce,2026-02-05,Practice owner
+contact.l047-2@practice-account-l047.example,practice-account-l047.example,hard bounce,2026-02-05,Practice owner
+contact.l056-1@practice-account-l056.example,practice-account-l056.example,hard bounce,2026-02-05,Practice owner
+contact.l054-2@practice-account-l054.example,practice-account-l054.example,hard bounce,2026-02-05,Practice owner
+contact.l066-2@practice-account-l066.example,practice-account-l066.example,hard bounce,2026-02-05,Practice owner
+contact.l064-2@practice-account-l064.example,practice-account-l064.example,hard bounce,2026-02-05,Practice owner
+contact.l062-3@practice-account-l062.example,practice-account-l062.example,hard bounce,2026-02-05,Practice owner
+contact.l075-3@practice-account-l075.example,practice-account-l075.example,hard bounce,2026-02-05,Practice owner
+contact.l074-1@practice-account-l074.example,practice-account-l074.example,hard bounce,2026-02-05,Practice owner
+contact.l072-1@practice-account-l072.example,practice-account-l072.example,hard bounce,2026-02-05,Practice owner
+contact.l084-3@practice-account-l084.example,practice-account-l084.example,hard bounce,2026-02-05,Practice owner
+contact.l083-1@practice-account-l083.example,practice-account-l083.example,hard bounce,2026-02-05,Practice owner
+contact.l094-1@practice-account-l094.example,practice-account-l094.example,hard bounce,2026-02-05,Practice owner
+contact.l092-1@practice-account-l092.example,practice-account-l092.example,hard bounce,2026-02-05,Practice owner
+,practice-account-f026.example,open deal,2026-02-05,Rep 2
+,practice-account-w054.example,open deal,2026-02-09,Rep 3
+,practice-account-w161.example,open deal,2026-02-12,Founder
+,practice-account-l096.example,open deal,2026-02-13,Rep 1
+,practice-account-f011.example,customer,2026-02-24,Rep 2
+,practice-account-f044.example,open deal,2026-03-04,Rep 2
+,practice-account-w064.example,open deal,2026-03-05,Rep 3
+,practice-account-w003.example,customer,2026-03-06,Founder
+,practice-account-l012.example,customer,2026-03-18,Rep 1
+,practice-account-l090.example,open deal,2026-03-24,Rep 1

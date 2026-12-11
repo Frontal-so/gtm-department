@@ -1,0 +1,16 @@
+company,domain,industry,employees,country,tools,funding_stage,source_url,read_on
+Practice Candidate K01,practice-candidate-k01.example,logistics and transport,340,United Kingdom,planning spreadsheets,investor-backed,https://practice-candidate-k01.example/about,2026-01-07
+Practice Candidate K02,practice-candidate-k02.example,field services,180,United Kingdom,a job management system,private,https://practice-candidate-k02.example/about,2026-01-07
+Practice Candidate K03,practice-candidate-k03.example,wholesale distribution,900,United Kingdom,,private,https://practice-candidate-k03.example/about,2026-01-07
+Practice Candidate K04,practice-candidate-k04.example,logistics and transport,1200,United Kingdom,,private,https://practice-candidate-k04.example/about,2026-01-07
+Practice Candidate K05,practice-candidate-k05.example,field services,260,United Kingdom,planning spreadsheets,private,https://practice-candidate-k05.example/about,2026-01-07
+Practice Candidate K06,practice-candidate-k06.example,wholesale distribution,640,United Kingdom,a job management system,investor-backed,https://practice-candidate-k06.example/about,2026-01-07
+Practice Candidate K07,practice-candidate-k07.example,logistics and transport,75,United Kingdom,,private,https://practice-candidate-k07.example/about,2026-01-07
+Practice Candidate K08,practice-candidate-k08.example,facilities management,410,United Kingdom,,private,https://practice-candidate-k08.example/about,2026-01-07
+Practice Candidate K09,practice-candidate-k09.example,wholesale distribution,520,United Kingdom,planning spreadsheets,private,https://practice-candidate-k09.example/about,2026-01-07
+Practice Candidate K10,practice-candidate-k10.example,logistics and transport,3100,United Kingdom,a job management system,private,https://practice-candidate-k10.example/about,2026-01-07
+Practice Candidate K11,practice-candidate-k11.example,field services,230,United Kingdom,,investor-backed,https://practice-candidate-k11.example/about,2026-01-07
+Practice Candidate K12,practice-candidate-k12.example,wholesale distribution,770,Ireland,,private,https://practice-candidate-k12.example/about,2026-01-07
+Practice Candidate K13,practice-candidate-k13.example,logistics and transport,150,United Kingdom,planning spreadsheets,private,https://practice-candidate-k13.example/about,2026-01-07
+Practice Candidate K14,practice-candidate-k14.example,field services,480,France,a job management system,private,https://practice-candidate-k14.example/about,2026-01-07
+Practice Candidate K15,practice-candidate-k15.example,wholesale distribution,690,United Kingdom,,private,https://practice-candidate-k15.example/about,2026-01-07

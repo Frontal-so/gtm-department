@@ -1,0 +1,10 @@
+company,domain,type,occurred_on,headline,amount,source_url,found_on
+Practice Account W047,practice-account-w047.example,layoff,2026-01-08,Practice Account W047 confirms 40 warehouse roles will go after losing a contract.,,https://practice-account-w047.example/news/2026-01-09-layoff,2026-01-09
+Practice Account W031,practice-account-w031.example,new leader,2025-12-15,"Practice Account W031 names a new Head of Logistics, in post from 15 December.",,https://practice-account-w031.example/news/2026-01-12-new-leader,2026-01-12
+Practice Account W031,practice-account-w031.example,hiring,2026-01-09,Practice Account W031 lists four open roles for transport planners.,,https://practice-account-w031.example/news/2026-01-12-hiring,2026-01-12
+Practice Account W047,practice-account-w047.example,hiring,2026-01-19,Practice Account W047 lists two open roles for planners at its northern depot.,,https://practice-account-w047.example/news/2026-01-20-hiring,2026-01-20
+Practice Account F021,practice-account-f021.example,funding,2026-02-03,Practice Account F021 takes new investment to open two regional hubs.,6000000,https://practice-account-f021.example/news/2026-02-04-funding,2026-02-04
+Practice Account L066,practice-account-l066.example,expansion,,Practice Account L066 opens a new cross-dock site (date not given on the page).,,https://practice-account-l066.example/news/2026-02-16-expansion,2026-02-16
+Practice Account W052,practice-account-w052.example,expansion,2026-03-02,Practice Account W052 opens a fourth distribution centre.,,https://practice-account-w052.example/news/2026-03-03-expansion,2026-03-03
+Practice Account L090,practice-account-l090.example,new leader,2026-03-02,Practice Account L090 appoints a new Head of Operations.,,https://practice-account-l090.example/news/2026-03-16-new-leader,2026-03-16
+Practice Account F105,practice-account-f105.example,hiring,2026-03-10,Practice Account F105 lists six open roles for field engineers.,,https://practice-account-f105.example/news/2026-03-11-hiring,2026-03-11

@@ -1,0 +1,28 @@
+company,email,step,day,channel,thread,subject,body,words,flag
+Practice Account F043,contact.f043-1@practice-account-f043.example,1,1,email,same,the job history,"{first_line} When a job changes, our tool re-plans the day across your sites, so the planner is not rebuilding it by phone. Is that worth a look this quarter?
+
+If this is not for you, reply ""no"" and I will not write again.",56,first line is a claim from your file: confirm before load
+Practice Account F043,contact.f043-1@practice-account-f043.example,2,4,email,same,(reply in thread),"One thing I left out: it reads the CRM and the accounting system you already use, so nothing is typed twice. Would a two-line summary of how that works be useful?
+
+If this is not for you, reply ""no"" and I will not write again.",45,
+Practice Account F043,contact.f043-1@practice-account-f043.example,3,17,email,new,right person,"Last note from me. If planning sits with someone else at {company}, who should I ask? Happy to send them a one-page summary instead.
+
+If this is not for you, reply ""no"" and I will not write again.",38,
+Practice Account F044,contact.f044-1@practice-account-f044.example,1,1,email,same,the job history,"{first_line} When a job changes, our tool re-plans the day across your sites, so the planner is not rebuilding it by phone. Is that worth a look this quarter?
+
+If this is not for you, reply ""no"" and I will not write again.",56,first line is a claim from your file: confirm before load
+Practice Account F044,contact.f044-1@practice-account-f044.example,2,4,email,same,(reply in thread),"One thing I left out: it reads the CRM and the accounting system you already use, so nothing is typed twice. Would a two-line summary of how that works be useful?
+
+If this is not for you, reply ""no"" and I will not write again.",45,
+Practice Account F044,contact.f044-1@practice-account-f044.example,3,17,email,new,right person,"Last note from me. If planning sits with someone else at {company}, who should I ask? Happy to send them a one-page summary instead.
+
+If this is not for you, reply ""no"" and I will not write again.",38,
+Practice Account F045,contact.f045-1@practice-account-f045.example,1,1,email,same,the job history,"{first_line} When a job changes, our tool re-plans the day across your sites, so the planner is not rebuilding it by phone. Is that worth a look this quarter?
+
+If this is not for you, reply ""no"" and I will not write again.",56,first line is a claim from your file: confirm before load
+Practice Account F045,contact.f045-1@practice-account-f045.example,2,4,email,same,(reply in thread),"One thing I left out: it reads the CRM and the accounting system you already use, so nothing is typed twice. Would a two-line summary of how that works be useful?
+
+If this is not for you, reply ""no"" and I will not write again.",45,
+Practice Account F045,contact.f045-1@practice-account-f045.example,3,17,email,new,right person,"Last note from me. If planning sits with someone else at {company}, who should I ask? Happy to send them a one-page summary instead.
+
+If this is not for you, reply ""no"" and I will not write again.",38,

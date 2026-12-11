@@ -1,0 +1,121 @@
+company_name,company_domain,tier,contacts_target,role,name,title,source,status
+Practice Account L001,practice-account-l001.example,Tier 1,2 to 4,champion,Contact L001-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L001,practice-account-l001.example,Tier 1,2 to 4,economic buyer,Contact L001-2,Operations Director,data/lists/L1.csv,known
+Practice Account L001,practice-account-l001.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L001,practice-account-l001.example,Tier 1,2 to 4,end user,Contact L001-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L001,practice-account-l001.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L001,practice-account-l001.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L002,practice-account-l002.example,Tier 1,2 to 4,champion,Contact L002-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L002,practice-account-l002.example,Tier 1,2 to 4,economic buyer,Contact L002-2,Operations Director,data/lists/L1.csv,known
+Practice Account L002,practice-account-l002.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L002,practice-account-l002.example,Tier 1,2 to 4,end user,Contact L002-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L002,practice-account-l002.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L002,practice-account-l002.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L003,practice-account-l003.example,Tier 1,2 to 4,champion,Contact L003-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L003,practice-account-l003.example,Tier 1,2 to 4,economic buyer,Contact L003-2,Operations Director,data/lists/L1.csv,known
+Practice Account L003,practice-account-l003.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L003,practice-account-l003.example,Tier 1,2 to 4,end user,Contact L003-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L003,practice-account-l003.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L003,practice-account-l003.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L004,practice-account-l004.example,Tier 1,2 to 4,champion,Contact L004-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L004,practice-account-l004.example,Tier 1,2 to 4,economic buyer,Contact L004-2,Operations Director,data/lists/L1.csv,known
+Practice Account L004,practice-account-l004.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L004,practice-account-l004.example,Tier 1,2 to 4,end user,Contact L004-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L004,practice-account-l004.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L004,practice-account-l004.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L005,practice-account-l005.example,Tier 1,2 to 4,champion,Contact L005-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L005,practice-account-l005.example,Tier 1,2 to 4,economic buyer,Contact L005-2,Operations Director,data/lists/L1.csv,known
+Practice Account L005,practice-account-l005.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L005,practice-account-l005.example,Tier 1,2 to 4,end user,Contact L005-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L005,practice-account-l005.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L005,practice-account-l005.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L006,practice-account-l006.example,Tier 2,1 to 2,champion,Contact L006-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L006,practice-account-l006.example,Tier 2,1 to 2,economic buyer,Contact L006-2,Operations Director,data/lists/L1.csv,known
+Practice Account L006,practice-account-l006.example,Tier 2,1 to 2,technical evaluator,to find,,,to find
+Practice Account L006,practice-account-l006.example,Tier 2,1 to 2,end user,Contact L006-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L006,practice-account-l006.example,Tier 2,1 to 2,blocker,to find,,,to find
+Practice Account L006,practice-account-l006.example,Tier 2,1 to 2,coach,to find,,,to find
+Practice Account L007,practice-account-l007.example,Tier 2,1 to 2,champion,Contact L007-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L007,practice-account-l007.example,Tier 2,1 to 2,economic buyer,Contact L007-2,Operations Director,data/lists/L1.csv,known
+Practice Account L007,practice-account-l007.example,Tier 2,1 to 2,technical evaluator,to find,,,to find
+Practice Account L007,practice-account-l007.example,Tier 2,1 to 2,end user,Contact L007-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L007,practice-account-l007.example,Tier 2,1 to 2,blocker,to find,,,to find
+Practice Account L007,practice-account-l007.example,Tier 2,1 to 2,coach,to find,,,to find
+Practice Account L010,practice-account-l010.example,Tier 1,2 to 4,champion,Contact L010-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L010,practice-account-l010.example,Tier 1,2 to 4,economic buyer,Contact L010-2,Operations Director,data/lists/L1.csv,known
+Practice Account L010,practice-account-l010.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L010,practice-account-l010.example,Tier 1,2 to 4,end user,Contact L010-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L010,practice-account-l010.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L010,practice-account-l010.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L011,practice-account-l011.example,Tier 1,2 to 4,champion,Contact L011-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L011,practice-account-l011.example,Tier 1,2 to 4,economic buyer,Contact L011-2,Operations Director,data/lists/L1.csv,known
+Practice Account L011,practice-account-l011.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L011,practice-account-l011.example,Tier 1,2 to 4,end user,Contact L011-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L011,practice-account-l011.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L011,practice-account-l011.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L013,practice-account-l013.example,Tier 1,2 to 4,champion,Contact L013-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L013,practice-account-l013.example,Tier 1,2 to 4,economic buyer,Contact L013-2,Operations Director,data/lists/L1.csv,known
+Practice Account L013,practice-account-l013.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L013,practice-account-l013.example,Tier 1,2 to 4,end user,Contact L013-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L013,practice-account-l013.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L013,practice-account-l013.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L014,practice-account-l014.example,Tier 1,2 to 4,champion,Contact L014-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L014,practice-account-l014.example,Tier 1,2 to 4,economic buyer,Contact L014-2,Operations Director,data/lists/L1.csv,known
+Practice Account L014,practice-account-l014.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L014,practice-account-l014.example,Tier 1,2 to 4,end user,Contact L014-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L014,practice-account-l014.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L014,practice-account-l014.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L015,practice-account-l015.example,Tier 1,2 to 4,champion,Contact L015-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L015,practice-account-l015.example,Tier 1,2 to 4,economic buyer,Contact L015-2,Operations Director,data/lists/L1.csv,known
+Practice Account L015,practice-account-l015.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L015,practice-account-l015.example,Tier 1,2 to 4,end user,Contact L015-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L015,practice-account-l015.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L015,practice-account-l015.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L016,practice-account-l016.example,Tier 2,1 to 2,champion,Contact L016-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L016,practice-account-l016.example,Tier 2,1 to 2,economic buyer,Contact L016-2,Operations Director,data/lists/L1.csv,known
+Practice Account L016,practice-account-l016.example,Tier 2,1 to 2,technical evaluator,to find,,,to find
+Practice Account L016,practice-account-l016.example,Tier 2,1 to 2,end user,Contact L016-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L016,practice-account-l016.example,Tier 2,1 to 2,blocker,to find,,,to find
+Practice Account L016,practice-account-l016.example,Tier 2,1 to 2,coach,to find,,,to find
+Practice Account L017,practice-account-l017.example,Tier 2,1 to 2,champion,Contact L017-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L017,practice-account-l017.example,Tier 2,1 to 2,economic buyer,Contact L017-2,Operations Director,data/lists/L1.csv,known
+Practice Account L017,practice-account-l017.example,Tier 2,1 to 2,technical evaluator,to find,,,to find
+Practice Account L017,practice-account-l017.example,Tier 2,1 to 2,end user,Contact L017-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L017,practice-account-l017.example,Tier 2,1 to 2,blocker,to find,,,to find
+Practice Account L017,practice-account-l017.example,Tier 2,1 to 2,coach,to find,,,to find
+Practice Account L020,practice-account-l020.example,Tier 1,2 to 4,champion,Contact L020-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L020,practice-account-l020.example,Tier 1,2 to 4,economic buyer,Contact L020-2,Operations Director,data/lists/L1.csv,known
+Practice Account L020,practice-account-l020.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L020,practice-account-l020.example,Tier 1,2 to 4,end user,Contact L020-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L020,practice-account-l020.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L020,practice-account-l020.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L021,practice-account-l021.example,Tier 1,2 to 4,champion,Contact L021-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L021,practice-account-l021.example,Tier 1,2 to 4,economic buyer,Contact L021-2,Operations Director,data/lists/L1.csv,known
+Practice Account L021,practice-account-l021.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L021,practice-account-l021.example,Tier 1,2 to 4,end user,Contact L021-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L021,practice-account-l021.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L021,practice-account-l021.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L022,practice-account-l022.example,Tier 1,2 to 4,champion,Contact L022-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L022,practice-account-l022.example,Tier 1,2 to 4,economic buyer,Contact L022-2,Operations Director,data/lists/L1.csv,known
+Practice Account L022,practice-account-l022.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L022,practice-account-l022.example,Tier 1,2 to 4,end user,Contact L022-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L022,practice-account-l022.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L022,practice-account-l022.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L023,practice-account-l023.example,Tier 1,2 to 4,champion,Contact L023-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L023,practice-account-l023.example,Tier 1,2 to 4,economic buyer,Contact L023-2,Operations Director,data/lists/L1.csv,known
+Practice Account L023,practice-account-l023.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L023,practice-account-l023.example,Tier 1,2 to 4,end user,Contact L023-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L023,practice-account-l023.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L023,practice-account-l023.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L024,practice-account-l024.example,Tier 1,2 to 4,champion,Contact L024-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L024,practice-account-l024.example,Tier 1,2 to 4,economic buyer,Contact L024-2,Operations Director,data/lists/L1.csv,known
+Practice Account L024,practice-account-l024.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L024,practice-account-l024.example,Tier 1,2 to 4,end user,Contact L024-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L024,practice-account-l024.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L024,practice-account-l024.example,Tier 1,2 to 4,coach,to find,,,to find
+Practice Account L025,practice-account-l025.example,Tier 1,2 to 4,champion,Contact L025-1,Head of Operations,data/lists/L1.csv,known
+Practice Account L025,practice-account-l025.example,Tier 1,2 to 4,economic buyer,Contact L025-2,Operations Director,data/lists/L1.csv,known
+Practice Account L025,practice-account-l025.example,Tier 1,2 to 4,technical evaluator,to find,,,to find
+Practice Account L025,practice-account-l025.example,Tier 1,2 to 4,end user,Contact L025-3,Transport Manager,data/lists/L1.csv,known
+Practice Account L025,practice-account-l025.example,Tier 1,2 to 4,blocker,to find,,,to find
+Practice Account L025,practice-account-l025.example,Tier 1,2 to 4,coach,to find,,,to find

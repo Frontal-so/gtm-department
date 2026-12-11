@@ -1,0 +1,5 @@
+test_date,sender_group,seed_group,seeds,inbox,spam,other
+2026-01-16,mailboxes 1 to 4,practice seed set,40,35,3,2
+2026-02-04,mailboxes 1 to 4,practice seed set,40,30,8,2
+2026-02-18,mailboxes 1 to 4,practice seed set,40,36,3,1
+2026-03-04,mailboxes 1 to 5,practice seed set,40,34,4,2

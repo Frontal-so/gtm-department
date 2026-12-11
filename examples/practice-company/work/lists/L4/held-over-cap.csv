@@ -1,0 +1,3 @@
+email,first_name,last_name,title,company_name,company_domain,profile_url,phone,location,role,industry,employee_count,gateway,source,reason
+contact.f097-4@practice-account-f097.example,Contact,F097-4,Planner,Practice Account F097,practice-account-f097.example,,,United Kingdom,end user,field services,120,,crm-export,"over the cap of 3 at practice-account-f097.example; kept the champion, the economic buyer and the first end user (role order in gtm/icp.md)"
+contact.f097-5@practice-account-f097.example,Contact,F097-5,Dispatcher,Practice Account F097,practice-account-f097.example,,,United Kingdom,end user,field services,120,,crm-export,"over the cap of 3 at practice-account-f097.example; kept the champion, the economic buyer and the first end user (role order in gtm/icp.md)"

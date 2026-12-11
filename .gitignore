@@ -1,0 +1,14 @@
+# Your secrets and your connector settings. Never commit them.
+.env
+.env.*
+.mcp.json
+.claude/settings.local.json
+
+# Private copy block: your workspace (real accounts, contacts, deals, outputs). Never commit it to a public repository.
+# In a private copy only, delete the three lines below and keep these two marker lines (docs/data-path.md, step 5).
+/gtm/
+/data/
+/work/
+# End of the private copy block.
+
+node_modules/

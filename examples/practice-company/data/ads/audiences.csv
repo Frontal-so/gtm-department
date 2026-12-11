@@ -1,0 +1,15 @@
+audience,type,source,window_days,created_on,size,size_on,status
+Cold: ICP operations leads,cold,targeting,,2026-02-12,42000,2026-03-09,live
+"Site visitors, 30 days",retargeting,site visitors,30,2026-01-20,2400,2026-03-09,live
+"Site visitors, 90 days",retargeting,site visitors,90,2026-01-20,5100,2026-03-09,live
+"Pricing or demo page visitors, 30 days",retargeting,pricing or demo page visitors,30,2026-01-20,310,2026-03-09,live
+"Pricing or demo page visitors, 90 days",retargeting,pricing or demo page visitors,90,2026-01-20,720,2026-03-09,live
+"Site visitors, 180 days",retargeting,site visitors,180,2026-02-13,3300,2026-03-09,live
+"Video viewers 50%, 30 days",retargeting,video viewers 50%,30,2026-02-13,1650,2026-03-09,live
+"Video viewers 50%, 90 days",retargeting,video viewers 50%,90,2026-02-13,1650,2026-03-09,live
+"Video viewers 97%, 30 days",retargeting,video viewers 97%,30,2026-02-13,240,2026-03-09,live
+"Ad engagers, 90 days",retargeting,ad engagers,90,2026-02-13,2900,2026-03-09,live
+"Company page visitors, 180 days",retargeting,company page visitors,180,2026-02-13,860,2026-03-09,live
+"Lead form openers, 90 days",retargeting,lead form openers,90,2026-02-13,65,2026-03-09,building
+"Customers, excluded",exclusion,contact list,,2026-01-20,,,live
+"Leads, excluded",exclusion,contact list,,2026-02-13,,,live

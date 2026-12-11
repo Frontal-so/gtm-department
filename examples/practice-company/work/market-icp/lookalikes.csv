@@ -1,0 +1,16 @@
+rank,company,domain,matched,missed,unknown,score,source_url,read_on
+1,Practice Candidate K05,practice-candidate-k05.example,industry; size; country; tools; funding stage,,,5 of 5,https://practice-candidate-k05.example/about,2026-01-07
+2,Practice Candidate K09,practice-candidate-k09.example,industry; size; country; tools; funding stage,,,5 of 5,https://practice-candidate-k09.example/about,2026-01-07
+3,Practice Candidate K03,practice-candidate-k03.example,industry; size; country; funding stage,,tools,4 of 5,https://practice-candidate-k03.example/about,2026-01-07
+4,Practice Candidate K04,practice-candidate-k04.example,industry; size; country; funding stage,,tools,4 of 5,https://practice-candidate-k04.example/about,2026-01-07
+5,Practice Candidate K15,practice-candidate-k15.example,industry; size; country; funding stage,,tools,4 of 5,https://practice-candidate-k15.example/about,2026-01-07
+6,Practice Candidate K01,practice-candidate-k01.example,industry; size; country; tools,funding stage (investor-backed),,4 of 5,https://practice-candidate-k01.example/about,2026-01-07
+7,Practice Candidate K13,practice-candidate-k13.example,industry; country; tools; funding stage,size (150 employees),,4 of 5,https://practice-candidate-k13.example/about,2026-01-07
+8,Practice Candidate K07,practice-candidate-k07.example,industry; country; funding stage,size (75 employees),tools,3 of 5,https://practice-candidate-k07.example/about,2026-01-07
+9,Practice Candidate K08,practice-candidate-k08.example,size; country; funding stage,industry (facilities management),tools,3 of 5,https://practice-candidate-k08.example/about,2026-01-07
+10,Practice Candidate K12,practice-candidate-k12.example,industry; size; funding stage,country (Ireland),tools,3 of 5,https://practice-candidate-k12.example/about,2026-01-07
+11,Practice Candidate K02,practice-candidate-k02.example,industry; country; funding stage,size (180 employees); tools (a job management system),,3 of 5,https://practice-candidate-k02.example/about,2026-01-07
+12,Practice Candidate K06,practice-candidate-k06.example,industry; size; country,tools (a job management system); funding stage (investor-backed),,3 of 5,https://practice-candidate-k06.example/about,2026-01-07
+13,Practice Candidate K10,practice-candidate-k10.example,industry; country; funding stage,"size (3,100 employees); tools (a job management system)",,3 of 5,https://practice-candidate-k10.example/about,2026-01-07
+14,Practice Candidate K14,practice-candidate-k14.example,industry; size; funding stage,country (France); tools (a job management system),,3 of 5,https://practice-candidate-k14.example/about,2026-01-07
+15,Practice Candidate K11,practice-candidate-k11.example,industry; country,size (230 employees); funding stage (investor-backed),tools,2 of 5,https://practice-candidate-k11.example/about,2026-01-07

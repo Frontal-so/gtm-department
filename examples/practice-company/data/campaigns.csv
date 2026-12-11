@@ -1,0 +1,7 @@
+campaign_id,name,segment,list,channel,version,state,created_on,planned_send_date,launch_date,owner,multi_thread,planned_volume
+C1,Logistics Q1 opener,logistics,L1b,email,A,paused,2026-01-14,2026-01-19,2026-01-19,Practice owner,no,222
+C2,Field services Q1 opener,field-services,L2b,email,A,paused,2026-01-21,2026-01-26,2026-01-26,Rep 2,no,84
+C3,Wholesale Q1 opener (control),wholesale,L3A,email,A,paused,2026-01-21,2026-01-27,2026-01-27,Founder,no,170
+C3B,Wholesale Q1 opener (variant),wholesale,L3B,email,B,paused,2026-01-21,2026-01-27,2026-01-27,Founder,no,170
+E1,Wholesale trade fair stand,wholesale,,events,,stopped,2026-01-15,2026-02-10,2026-02-10,Founder,no,
+C4,Field services second visits,field-services,L4,email,A,paused,2026-02-13,2026-02-16,2026-02-16,Rep 2,no,203

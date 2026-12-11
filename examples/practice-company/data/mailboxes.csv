@@ -1,0 +1,7 @@
+mailbox,domain,status,warmup_start,daily_cap,health_note,checked_on
+mailbox-1@practice-mail-1.example,practice-mail-1.example,active,2025-09-01,40,,2026-03-02
+mailbox-2@practice-mail-1.example,practice-mail-1.example,active,2025-09-01,40,,2026-03-02
+mailbox-3@practice-mail-2.example,practice-mail-2.example,active,2025-10-06,40,spam share rose in the 2026-02-04 placement test,2026-03-02
+mailbox-4@practice-mail-2.example,practice-mail-2.example,active,2025-10-06,40,,2026-03-02
+mailbox-5@practice-mail-3.example,practice-mail-3.example,active,2026-01-12,30,joined the sender group on 2026-03-02,2026-03-02
+mailbox-6@practice-mail-3.example,practice-mail-3.example,warming,2026-02-23,10,,2026-03-02

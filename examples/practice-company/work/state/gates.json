@@ -1,0 +1,251 @@
+{
+  "label": "Practice company: fictional practice data. Not a result, not a benchmark.",
+  "lists": {
+    "L1": {
+      "file": "data/lists/L1.csv",
+      "sha256": "1d904574d0e9bd257c47e077082d2def855ae42f105a7e2e46f64713c3c7ae74",
+      "total": 240,
+      "verified": 224,
+      "stale": 3,
+      "missing": 0,
+      "unverified": 12,
+      "noEmail": 1,
+      "share": 0.9333333333333333,
+      "verdict": "pass",
+      "checkedOn": "2026-01-13",
+      "export": {
+        "file": "work/exports/L1.csv",
+        "sha256": "2148f602c92617ebd3916dfc2f5a02ac7db2628aaf55345b07ccc06a30778d30",
+        "rows": 222,
+        "exportedOn": "2026-01-14"
+      }
+    },
+    "L2": {
+      "file": "data/lists/L2.csv",
+      "sha256": "365725483af41851ef57ee1f30b858e492c0af89db3bd35a0a78eb79c492b87f",
+      "total": 90,
+      "verified": 76,
+      "stale": 6,
+      "missing": 0,
+      "unverified": 7,
+      "noEmail": 1,
+      "share": 0.8444444444444444,
+      "verdict": "fail",
+      "checkedOn": "2026-01-13"
+    },
+    "L2b": {
+      "file": "data/lists/L2b.csv",
+      "sha256": "6e6b5383f2c8e829d5a3e54deaea0c8edf3d41da477e4259ef5afdb93394712d",
+      "total": 90,
+      "verified": 84,
+      "stale": 0,
+      "missing": 0,
+      "unverified": 5,
+      "noEmail": 1,
+      "share": 0.9333333333333333,
+      "verdict": "pass",
+      "checkedOn": "2026-01-20",
+      "export": {
+        "file": "work/exports/L2b.csv",
+        "sha256": "12ce56f0428444a5660c9b7b13af919ebb979d76fd81c64ddabc3a419528c54e",
+        "rows": 84,
+        "exportedOn": "2026-01-20"
+      }
+    },
+    "L3A": {
+      "file": "data/lists/L3A.csv",
+      "sha256": "dfe7ac0cd8e1f1c13e8e0b468d6c38fa78a0deb2cf6a19d07d76df35b5a52144",
+      "total": 180,
+      "verified": 170,
+      "stale": 2,
+      "missing": 0,
+      "unverified": 8,
+      "noEmail": 0,
+      "share": 0.9444444444444444,
+      "verdict": "pass",
+      "checkedOn": "2026-01-20",
+      "export": {
+        "file": "work/exports/L3A.csv",
+        "sha256": "7ac017cb570e5d37db8f4caddfdfcc26913ea18d21956d49325cfedff9e33b0d",
+        "rows": 170,
+        "exportedOn": "2026-01-20"
+      }
+    },
+    "L3B": {
+      "file": "data/lists/L3B.csv",
+      "sha256": "d5069479481ba18d5f2fbb6935ab3bc6d8a9b57c3d7cffa598e4040acbcc4717",
+      "total": 180,
+      "verified": 170,
+      "stale": 2,
+      "missing": 0,
+      "unverified": 8,
+      "noEmail": 0,
+      "share": 0.9444444444444444,
+      "verdict": "pass",
+      "checkedOn": "2026-01-20",
+      "export": {
+        "file": "work/exports/L3B.csv",
+        "sha256": "f3b8882151b8bacf726eefd653f80641870211c9f2b42f7047bd17c6f3e8e16e",
+        "rows": 170,
+        "exportedOn": "2026-01-20"
+      }
+    },
+    "L1b": {
+      "file": "data/lists/L1b.csv",
+      "sha256": "b3cb2d1699c94ef37ce570c8c42e230855dc80fea9b52525d561edbbf16beed4",
+      "total": 240,
+      "verified": 217,
+      "stale": 0,
+      "missing": 0,
+      "unverified": 22,
+      "noEmail": 1,
+      "share": 0.9041666666666667,
+      "verdict": "pass",
+      "checkedOn": "2026-02-06",
+      "export": {
+        "file": "work/exports/L1b.csv",
+        "sha256": "b4e75a4430277bdb87b7060d4953974c654c7248bacbde367510ab2245e7a8d5",
+        "rows": 210,
+        "exportedOn": "2026-02-06"
+      }
+    },
+    "L4": {
+      "file": "data/lists/L4.csv",
+      "sha256": "c34c95ae48a7bfa35668098252968d0d5ed31d36ac9e3c5ce2a63923bd9f17e2",
+      "total": 210,
+      "verified": 203,
+      "stale": 0,
+      "missing": 0,
+      "unverified": 7,
+      "noEmail": 0,
+      "share": 0.9666666666666667,
+      "verdict": "pass",
+      "checkedOn": "2026-02-12",
+      "export": {
+        "file": "work/exports/L4.csv",
+        "sha256": "38bcac5ef2cc81b517c992df5baa56f643642dd8142686d71d7c01b280905956",
+        "rows": 203,
+        "exportedOn": "2026-02-13"
+      }
+    }
+  },
+  "campaigns": {
+    "C1": {
+      "list": "L1b",
+      "listSha256": "b3cb2d1699c94ef37ce570c8c42e230855dc80fea9b52525d561edbbf16beed4",
+      "export": {
+        "file": "work/exports/L1b.csv",
+        "sha256": "b4e75a4430277bdb87b7060d4953974c654c7248bacbde367510ab2245e7a8d5",
+        "rows": 210
+      },
+      "state": "paused",
+      "builtOn": "2026-02-06",
+      "name": "Logistics Q1 opener",
+      "segment": "logistics",
+      "firstBuiltOn": "2026-01-14",
+      "verdict": "restarted",
+      "sent": 150,
+      "bounced": 1,
+      "rate": 0.006666666666666667,
+      "from": "2026-02-21",
+      "to": "2026-02-27",
+      "checkedOn": "2026-03-02",
+      "stoppedSince": "2026-02-02",
+      "restartedOn": "2026-02-09",
+      "statsFile": "data/history/2026-03-02_sends.csv",
+      "dailyLimit": 30
+    },
+    "C2": {
+      "list": "L2b",
+      "listSha256": "6e6b5383f2c8e829d5a3e54deaea0c8edf3d41da477e4259ef5afdb93394712d",
+      "export": {
+        "file": "work/exports/L2b.csv",
+        "sha256": "12ce56f0428444a5660c9b7b13af919ebb979d76fd81c64ddabc3a419528c54e",
+        "rows": 84
+      },
+      "state": "paused",
+      "builtOn": "2026-01-21",
+      "name": "Field services Q1 opener",
+      "segment": "field-services",
+      "verdict": "ok",
+      "sent": 44,
+      "bounced": 1,
+      "rate": 0.022727272727272728,
+      "from": "2026-02-07",
+      "to": "2026-02-13",
+      "checkedOn": "2026-02-16",
+      "stoppedSince": null,
+      "restartedOn": null,
+      "statsFile": "data/history/2026-02-16_sends.csv"
+    },
+    "C3": {
+      "list": "L3A",
+      "listSha256": "dfe7ac0cd8e1f1c13e8e0b468d6c38fa78a0deb2cf6a19d07d76df35b5a52144",
+      "export": {
+        "file": "work/exports/L3A.csv",
+        "sha256": "7ac017cb570e5d37db8f4caddfdfcc26913ea18d21956d49325cfedff9e33b0d",
+        "rows": 170
+      },
+      "state": "paused",
+      "builtOn": "2026-01-21",
+      "name": "Wholesale Q1 opener (control)",
+      "segment": "wholesale",
+      "verdict": "ok",
+      "sent": 170,
+      "bounced": 0,
+      "rate": 0,
+      "from": "2026-02-14",
+      "to": "2026-02-20",
+      "checkedOn": "2026-03-02",
+      "stoppedSince": null,
+      "restartedOn": null,
+      "statsFile": "data/history/2026-03-02_sends.csv"
+    },
+    "C3B": {
+      "list": "L3B",
+      "listSha256": "d5069479481ba18d5f2fbb6935ab3bc6d8a9b57c3d7cffa598e4040acbcc4717",
+      "export": {
+        "file": "work/exports/L3B.csv",
+        "sha256": "f3b8882151b8bacf726eefd653f80641870211c9f2b42f7047bd17c6f3e8e16e",
+        "rows": 170
+      },
+      "state": "paused",
+      "builtOn": "2026-01-21",
+      "name": "Wholesale Q1 opener (variant)",
+      "segment": "wholesale",
+      "verdict": "ok",
+      "sent": 170,
+      "bounced": 0,
+      "rate": 0,
+      "from": "2026-02-14",
+      "to": "2026-02-20",
+      "checkedOn": "2026-03-02",
+      "stoppedSince": null,
+      "restartedOn": null,
+      "statsFile": "data/history/2026-03-02_sends.csv"
+    },
+    "C4": {
+      "list": "L4",
+      "listSha256": "c34c95ae48a7bfa35668098252968d0d5ed31d36ac9e3c5ce2a63923bd9f17e2",
+      "export": {
+        "file": "work/exports/L4.csv",
+        "sha256": "38bcac5ef2cc81b517c992df5baa56f643642dd8142686d71d7c01b280905956",
+        "rows": 203
+      },
+      "state": "paused",
+      "builtOn": "2026-02-13",
+      "name": "Field services second visits",
+      "segment": "field-services",
+      "verdict": "ok",
+      "sent": 163,
+      "bounced": 0,
+      "rate": 0,
+      "from": "2026-03-07",
+      "to": "2026-03-13",
+      "checkedOn": "2026-03-16",
+      "stoppedSince": null,
+      "restartedOn": null,
+      "statsFile": "data/history/2026-03-16_sends.csv"
+    }
+  }
+}

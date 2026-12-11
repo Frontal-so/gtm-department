@@ -1,0 +1,9 @@
+company,domain,industry,size,region,must_have,verdict,reason,source
+Practice Account W047,practice-account-w047.example,pass,pass,pass,pass,pass,wholesale distribution; 220 people (band 200 to 2000); United Kingdom; 3 sites,"data/accounts.csv (the practice owner's list), 2026-01-05"
+Practice Account W031,practice-account-w031.example,pass,pass,pass,pass,pass,wholesale distribution; 1100 people (band 200 to 2000); United Kingdom; 12 sites,"data/accounts.csv (the practice owner's list), 2026-01-05"
+Practice Account F021,practice-account-f021.example,pass,pass,pass,pass,pass,field services; 270 people (band 100 to 500); United Kingdom; 12 sites,"data/accounts.csv (the practice owner's list), 2026-01-05"
+Practice Account L066,practice-account-l066.example,pass,pass,pass,pass,pass,logistics and transport; 220 people (band 200 to 1000); Ireland; 3 sites,"data/accounts.csv (the practice owner's list), 2026-01-05"
+Practice Account W052,practice-account-w052.example,pass,pass,pass,pass,pass,wholesale distribution; 1100 people (band 200 to 2000); United Kingdom; 6 sites,"data/accounts.csv (the practice owner's list), 2026-01-05"
+Practice Account L090,practice-account-l090.example,pass,pass,pass,pass,pass,logistics and transport; 630 people (band 200 to 1000); Ireland; 6 sites,"data/accounts.csv (the practice owner's list), 2026-01-05"
+Practice Account F105,practice-account-f105.example,pass,pass,pass,pass,pass,field services; 270 people (band 100 to 500); United Kingdom; 12 sites,"data/accounts.csv (the practice owner's list), 2026-01-05"
+Practice Account W077,practice-account-w077.example,pass,pass,pass,pass,pass,wholesale distribution; 220 people (band 200 to 2000); United Kingdom; 3 sites,"data/accounts.csv (the practice owner's list), 2026-01-05"

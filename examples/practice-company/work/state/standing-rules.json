@@ -1,0 +1,10 @@
+{
+  "label": "Practice company: fictional practice data. Not a result, not a benchmark.",
+  "pauseOverFivePercent": {
+    "approved": true,
+    "by": "Practice owner, in the setup chat",
+    "date": "2026-01-06",
+    "revoked": null,
+    "rule": "Pause a campaign through the connected sending tool once its bounce rate over the last 7 days passes 5%, then hand pause, limit or restart to me as a D04 receipt."
+  }
+}

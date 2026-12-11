@@ -1,0 +1,7 @@
+found_at,company,domain,band,lane,reason,owner,deadline,first_touch,on_time
+2026-01-12 07:00 UTC,Practice Account W031,practice-account-w031.example,50 to 99,under 24 hours,3+ distinct fresh signals (no slower than 24 hours),Founder,2026-01-13 07:00 UTC,"2026-01-12 10:31 UTC (email, Founder)",on time
+2026-02-04 07:00 UTC,Practice Account F021,practice-account-f021.example,0 to 19,keep watching,compound score 0,Rep 2,,"2026-02-06 11:15 UTC (email, Rep 2)",no deadline (keep watching)
+2026-02-16 07:00 UTC,Practice Account L066,practice-account-l066.example,20 to 49,this week,compound score 38,Rep 1,2026-02-23 07:00 UTC,none logged,missed: no touch logged by the deadline
+2026-03-03 07:00 UTC,Practice Account W052,practice-account-w052.example,20 to 49,this week,compound score 38,Founder,2026-03-10 07:00 UTC,none logged,missed: no touch logged by the deadline
+2026-03-11 07:00 UTC,Practice Account F105,practice-account-f105.example,50 to 99,under 72 hours,compound score 60,Rep 2,2026-03-14 07:00 UTC,none logged,missed: no touch logged by the deadline
+2026-03-16 07:00 UTC,Practice Account L090,practice-account-l090.example,50 to 99,under 1 hour,a champion's move to a target account (straight to the one-hour lane),Rep 1,2026-03-16 08:00 UTC,"2026-03-17 09:55 UTC (email, Rep 1)",late by 26 hours

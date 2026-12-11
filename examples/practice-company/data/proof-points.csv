@@ -1,0 +1,5 @@
+claim_id,customer_label,customer_name,name_permission_written,metric,before,after,period,how_measured,quote_text,quote_speaker_role,quote_approved,source,date
+P1,a logistics operator with 14 depots,Practice Customer C03,no,hours a day spent planning,3,1,first 8 weeks,the planners' own time log,The morning re-plan is done before the first van leaves.,Head of Operations,yes,practice customer review call,2025-08-28
+P2,Practice Customer C09,Practice Customer C09,yes,planner overtime hours a month,64,22,December 2025 against September 2025,payroll overtime report,,,no,practice customer review call,2026-01-14
+P3,a wholesale distributor,Practice Customer C05,no,missed delivery windows a month,61,23,first busy season,their delivery log,Sales now promises the windows the fleet can keep.,Head of Logistics,no,practice customer review call,2026-01-20
+P4,a field service firm,Practice Customer C04,no,second visits a month,,,,not measured yet,,,no,practice owner's note,2026-01-06

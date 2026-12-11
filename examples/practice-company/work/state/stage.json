@@ -1,0 +1,15 @@
+{
+  "label": "Practice company: fictional practice data. Not a result, not a benchmark.",
+  "agreements": {
+    "icp": {
+      "sha256": "0d7f93e6fee738af555d4bb86748e4f201e3b3c0c95ad2894efbb18f0e1cb09b",
+      "date": "2026-01-06",
+      "by": "Practice owner"
+    },
+    "metrics": {
+      "sha256": "3646b7efcd3fc503b1e5ef363fe11983d1ed9cc38920c934febbe97d0502c061",
+      "date": "2026-01-06",
+      "by": "Practice owner"
+    }
+  }
+}

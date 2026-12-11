@@ -1,0 +1,5 @@
+email,company_name,verification_status,verified_on,days_old_at_send,reverify_from,reverify_by
+contact.l010-3@practice-account-l010.example,Practice Account L010,valid,2025-11-10,70,2026-01-17,2026-01-19
+contact.l025-3@practice-account-l025.example,Practice Account L025,valid,2025-11-10,70,2026-01-17,2026-01-19
+contact.l037-3@practice-account-l037.example,Practice Account L037,valid,2025-11-10,70,2026-01-17,2026-01-19
+,Practice Account L046,,(none),,2026-01-17,2026-01-19

@@ -1,0 +1,2 @@
+reply_id,received_at,contact_name,company_name,campaign_id,text,best_guess,what_made_it_unclear,easy_question_draft
+R0106,2026-03-10T12:22:00Z,Contact F067-1,Practice Account F067,C4,Who gave you my address?,neutral_question (0.55),"a question about the address, which could be curiosity or the start of a complaint",Your address came from {where it came from}. Would you like me to stop writing to you?

@@ -1,0 +1,2 @@
+reply_id,received_at,contact_name,company_name,campaign_id,sequence_step,text,legal_threat,campaign_sent_to_date,hostile_to_date,hostile_pct,opt_outs_to_date,opt_out_pct,pause_flag,read_by_person
+R0103,2026-03-05T12:01:00Z,Contact F063-3,Practice Account F063,C4,3,This is the third email this week. Do your homework before you write to people.,no,609,2,0.33%,4,0.66%,yes: hostile over 0.3% of sends,2026-03-05T13:01:00Z

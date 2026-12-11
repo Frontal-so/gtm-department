@@ -1,0 +1,2 @@
+reply_id,received_at,contact_name,company_name,campaign_id,sequence_step,text,legal_threat,campaign_sent_to_date,hostile_to_date,hostile_pct,opt_outs_to_date,opt_out_pct,pause_flag,read_by_person
+R0099,2026-03-02T09:33:00Z,Contact F057-3,Practice Account F057,C4,3,This is the third email this week. Do your homework before you write to people.,no,566,1,0.18%,3,0.53%,no,2026-03-02T10:33:00Z
